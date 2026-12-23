@@ -1,0 +1,55 @@
+{
+  "app": {
+    "name": "EduLearn",
+    "tagline": "Jukwaa la kujifunza na mafunzo"
+  },
+  "nav": {
+    "home": "Nyumbani",
+    "workspace": "Eneo la kazi",
+    "skipToContent": "Ruka hadi maudhui makuu"
+  },
+  "home": {
+    "title": "Karibu EduLearn",
+    "subtitle": "Msingi thabiti wa kujifunza, kufundisha, na shughuli za mafunzo.",
+    "cta": "Fungua eneo la kazi",
+    "foundationTitle": "Msingi wa jukwaa",
+    "foundationBody": "Uelekezaji, API, lugha, na vipengele vya UI viko tayari kwa moduli zijazo.",
+    "routingTitle": "Uelekezaji",
+    "routingBody": "Njia za umma na zilizolindwa zimeandaliwa.",
+    "apiTitle": "Mteja wa API",
+    "apiBody": "Mteja wa Axios na TanStack Query vimewekwa.",
+    "i18nTitle": "Lugha",
+    "i18nBody": "Kiingereza, Kiswahili, Kigujarati, na Kiarabu vimeandaliwa."
+  },
+  "workspace": {
+    "title": "Eneo la kazi",
+    "body": "Eneo hili lililolindwa ni kishikilia nafasi. Uthibitishaji utaongezwa baadaye."
+  },
+  "health": {
+    "title": "Afya ya seva",
+    "checking": "Inakagua hali ya huduma",
+    "available": "Huduma inapatikana",
+    "unavailable": "Huduma haipatikani kwa sasa",
+    "retry": "Jaribu tena",
+    "statusLabel": "Hali"
+  },
+  "errors": {
+    "generic": "Hitilafu imetokea. Tafadhali jaribu tena.",
+    "notFoundTitle": "Ukurasa haujapatikana",
+    "notFoundBody": "Ukurasa ulioomba haupo.",
+    "goHome": "Rudi nyumbani",
+    "boundaryTitle": "Imeshindikana kuonyesha ukurasa huu",
+    "boundaryBody": "Hitilafu isiyotarajiwa imetokea. Unaweza kupakia upya programu.",
+    "reload": "Pakia upya programu"
+  },
+  "language": {
+    "label": "Lugha"
+  },
+  "common": {
+    "loading": "Inapakia",
+    "empty": "Hakuna vipengee vya kuonyesha"
+  },
+  "footer": {
+    "note": "Msingi wa EduLearn LMS na TMS"
+  }
+}

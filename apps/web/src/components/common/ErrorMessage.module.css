@@ -1,0 +1,13 @@
+.error {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  border: 1px solid #f3c0bb;
+  border-radius: var(--radius-md);
+  background: var(--color-danger-bg);
+  color: var(--color-danger);
+}
+
+.title {
+  font-size: var(--font-size-md);
+}

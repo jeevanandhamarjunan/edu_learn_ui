@@ -1,0 +1,55 @@
+{
+  "app": {
+    "name": "EduLearn",
+    "tagline": "Learning and training platform"
+  },
+  "nav": {
+    "home": "Home",
+    "workspace": "Workspace",
+    "skipToContent": "Skip to main content"
+  },
+  "home": {
+    "title": "Welcome to EduLearn",
+    "subtitle": "A scalable foundation for learning, teaching, and training operations.",
+    "cta": "Open workspace",
+    "foundationTitle": "Platform foundation",
+    "foundationBody": "Routing, API access, localization, and shared UI primitives are ready for later modules.",
+    "routingTitle": "Routing",
+    "routingBody": "Public and protected route structures are in place.",
+    "apiTitle": "API client",
+    "apiBody": "Shared Axios client and TanStack Query are configured.",
+    "i18nTitle": "Languages",
+    "i18nBody": "English, Kiswahili, Gujarati, and Arabic are prepared."
+  },
+  "workspace": {
+    "title": "Workspace",
+    "body": "This protected area is a placeholder. Authentication and authorization will be added in a later milestone."
+  },
+  "health": {
+    "title": "Backend health",
+    "checking": "Checking service status",
+    "available": "Service is available",
+    "unavailable": "Service is currently unavailable",
+    "retry": "Retry",
+    "statusLabel": "Status"
+  },
+  "errors": {
+    "generic": "Something went wrong. Please try again.",
+    "notFoundTitle": "Page not found",
+    "notFoundBody": "The page you requested does not exist.",
+    "goHome": "Go to home",
+    "boundaryTitle": "Unable to display this page",
+    "boundaryBody": "An unexpected error occurred. You can reload the application and try again.",
+    "reload": "Reload application"
+  },
+  "language": {
+    "label": "Language"
+  },
+  "common": {
+    "loading": "Loading",
+    "empty": "No items to display"
+  },
+  "footer": {
+    "note": "EduLearn LMS and TMS foundation"
+  }
+}
