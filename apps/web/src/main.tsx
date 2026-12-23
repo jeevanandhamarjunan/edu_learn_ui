@@ -1,18 +1,24 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import App from '@/App'
-import '@/config/env'
+import { env } from '@/config/env'
 import '@/localization/i18n'
-import '@/styles/index.css'
+import '@/styles/reference.css'
+import '@/styles/app.css'
 
-const rootElement = document.getElementById('root')
-
-if (!rootElement) {
-  throw new Error('Root element #root was not found')
+async function enableMocking() {
+  if (!import.meta.env.DEV || env.VITE_ENABLE_MOCK_API !== 'true') return
+  const { worker } = await import('@/mocks/browser')
+  await worker.start()
 }
 
-createRoot(rootElement).render(
-  <StrictMode>
-    <App />
-  </StrictMode>,
-)
+const rootElement = document.getElementById('root')
+if (!rootElement) throw new Error('Root element #root was not found')
+
+void enableMocking().then(() => {
+  createRoot(rootElement).render(
+    <StrictMode>
+      <App />
+    </StrictMode>,
+  )
+})

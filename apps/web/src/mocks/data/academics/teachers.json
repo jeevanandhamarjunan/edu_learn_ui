@@ -1,0 +1,962 @@
+[
+  {
+    "id": "USR-004",
+    "name": "Joseph Kimaro",
+    "email": "teacher@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-001",
+    "assignedClassIds": [
+      "CLS-001"
+    ],
+    "subjects": [
+      "Basic Computer Skills"
+    ],
+    "periods": 14,
+    "maxPeriods": 25,
+    "onTime": 70,
+    "rating": 4,
+    "status": "ACTIVE",
+    "login": "Google SSO",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T002",
+    "name": "Joseph Augustino",
+    "email": "teacher2@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-002",
+    "assignedClassIds": [
+      "CLS-002"
+    ],
+    "subjects": [
+      "Advanced Computer"
+    ],
+    "periods": 15,
+    "maxPeriods": 25,
+    "onTime": 71,
+    "rating": 4.1,
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T003",
+    "name": "Grace Hamisi",
+    "email": "teacher3@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-003",
+    "assignedClassIds": [
+      "CLS-003"
+    ],
+    "subjects": [
+      "Coding"
+    ],
+    "periods": 16,
+    "maxPeriods": 25,
+    "onTime": 72,
+    "rating": 4.2,
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T004",
+    "name": "Fatma Mrema",
+    "email": "teacher4@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-004",
+    "assignedClassIds": [
+      "CLS-004"
+    ],
+    "subjects": [
+      "Science"
+    ],
+    "periods": 17,
+    "maxPeriods": 25,
+    "onTime": 73,
+    "rating": 4.3,
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T005",
+    "name": "Peter Said",
+    "email": "teacher5@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-005",
+    "assignedClassIds": [
+      "CLS-005"
+    ],
+    "subjects": [
+      "Mathematics"
+    ],
+    "periods": 18,
+    "maxPeriods": 25,
+    "onTime": 74,
+    "rating": 4.4,
+    "status": "ACTIVE",
+    "login": "Google SSO",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T006",
+    "name": "Neema Kweka",
+    "email": "teacher6@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-006",
+    "assignedClassIds": [
+      "CLS-006"
+    ],
+    "subjects": [
+      "English"
+    ],
+    "periods": 19,
+    "maxPeriods": 25,
+    "onTime": 75,
+    "rating": 4.5,
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T007",
+    "name": "Baraka Rashid",
+    "email": "teacher7@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-007",
+    "assignedClassIds": [
+      "CLS-007"
+    ],
+    "subjects": [
+      "Kiswahili"
+    ],
+    "periods": 20,
+    "maxPeriods": 25,
+    "onTime": 76,
+    "rating": 4.6,
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T008",
+    "name": "Zawadi Lyimo",
+    "email": "teacher8@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-008",
+    "assignedClassIds": [
+      "CLS-008"
+    ],
+    "subjects": [
+      "AI Literacy"
+    ],
+    "periods": 21,
+    "maxPeriods": 25,
+    "onTime": 77,
+    "rating": 4.7,
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T009",
+    "name": "Juma Mwanga",
+    "email": "teacher9@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-009",
+    "assignedClassIds": [
+      "CLS-009"
+    ],
+    "subjects": [
+      "Digital Citizenship"
+    ],
+    "periods": 22,
+    "maxPeriods": 25,
+    "onTime": 78,
+    "rating": 4,
+    "status": "ACTIVE",
+    "login": "Google SSO",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T010",
+    "name": "Imani Juma",
+    "email": "teacher10@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-010",
+    "assignedClassIds": [
+      "CLS-010"
+    ],
+    "subjects": [
+      "Lab Practicals"
+    ],
+    "periods": 23,
+    "maxPeriods": 25,
+    "onTime": 79,
+    "rating": 4.1,
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T011",
+    "name": "Halima Massawe",
+    "email": "teacher11@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-001",
+    "assignedClassIds": [
+      "CLS-011"
+    ],
+    "subjects": [
+      "Basic Computer Skills"
+    ],
+    "periods": 24,
+    "maxPeriods": 25,
+    "onTime": 80,
+    "rating": 4.2,
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T012",
+    "name": "Salma Shayo",
+    "email": "teacher12@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-002",
+    "assignedClassIds": [
+      "CLS-012"
+    ],
+    "subjects": [
+      "Advanced Computer"
+    ],
+    "periods": 25,
+    "maxPeriods": 25,
+    "onTime": 81,
+    "rating": 4.3,
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T013",
+    "name": "Rehema Mollel",
+    "email": "teacher13@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-003",
+    "assignedClassIds": [
+      "CLS-013"
+    ],
+    "subjects": [
+      "Coding"
+    ],
+    "periods": 14,
+    "maxPeriods": 25,
+    "onTime": 82,
+    "rating": 4.4,
+    "status": "ACTIVE",
+    "login": "Google SSO",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T014",
+    "name": "Hassan Kimaro",
+    "email": "teacher14@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-004",
+    "assignedClassIds": [
+      "CLS-014"
+    ],
+    "subjects": [
+      "Science"
+    ],
+    "periods": 15,
+    "maxPeriods": 25,
+    "onTime": 83,
+    "rating": 4.5,
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T015",
+    "name": "Mary Nnko",
+    "email": "teacher15@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-005",
+    "assignedClassIds": [
+      "CLS-015"
+    ],
+    "subjects": [
+      "Mathematics"
+    ],
+    "periods": 16,
+    "maxPeriods": 25,
+    "onTime": 84,
+    "rating": 4.6,
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T016",
+    "name": "Daniel Ali",
+    "email": "teacher16@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-006",
+    "assignedClassIds": [
+      "CLS-016"
+    ],
+    "subjects": [
+      "English"
+    ],
+    "periods": 17,
+    "maxPeriods": 25,
+    "onTime": 85,
+    "rating": 4.7,
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T017",
+    "name": "Asha Mushi",
+    "email": "teacher17@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-007",
+    "assignedClassIds": [
+      "CLS-017"
+    ],
+    "subjects": [
+      "Kiswahili"
+    ],
+    "periods": 18,
+    "maxPeriods": 25,
+    "onTime": 86,
+    "rating": 4,
+    "status": "ACTIVE",
+    "login": "Google SSO",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T018",
+    "name": "Omari Augustino",
+    "email": "teacher18@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-008",
+    "assignedClassIds": [
+      "CLS-018"
+    ],
+    "subjects": [
+      "AI Literacy"
+    ],
+    "periods": 19,
+    "maxPeriods": 25,
+    "onTime": 87,
+    "rating": 4.1,
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T019",
+    "name": "Lucy Hamisi",
+    "email": "teacher19@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-009",
+    "assignedClassIds": [
+      "CLS-019"
+    ],
+    "subjects": [
+      "Digital Citizenship"
+    ],
+    "periods": 20,
+    "maxPeriods": 25,
+    "onTime": 88,
+    "rating": 4.2,
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T020",
+    "name": "Emmanuel Mrema",
+    "email": "teacher20@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-010",
+    "assignedClassIds": [
+      "CLS-020"
+    ],
+    "subjects": [
+      "Lab Practicals"
+    ],
+    "periods": 21,
+    "maxPeriods": 25,
+    "onTime": 89,
+    "rating": 4.3,
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T021",
+    "name": "Farida Said",
+    "email": "teacher21@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-001",
+    "assignedClassIds": [
+      "CLS-021"
+    ],
+    "subjects": [
+      "Basic Computer Skills"
+    ],
+    "periods": 22,
+    "maxPeriods": 25,
+    "onTime": 90,
+    "rating": 4.4,
+    "status": "ACTIVE",
+    "login": "Google SSO",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T022",
+    "name": "John Kweka",
+    "email": "teacher22@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-002",
+    "assignedClassIds": [
+      "CLS-022"
+    ],
+    "subjects": [
+      "Advanced Computer"
+    ],
+    "periods": 23,
+    "maxPeriods": 25,
+    "onTime": 91,
+    "rating": 4.5,
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T023",
+    "name": "Joyce Rashid",
+    "email": "teacher23@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-003",
+    "assignedClassIds": [
+      "CLS-023"
+    ],
+    "subjects": [
+      "Coding"
+    ],
+    "periods": 24,
+    "maxPeriods": 25,
+    "onTime": 92,
+    "rating": 4.6,
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T024",
+    "name": "Kelvin Lyimo",
+    "email": "teacher24@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-004",
+    "assignedClassIds": [
+      "CLS-024"
+    ],
+    "subjects": [
+      "Science"
+    ],
+    "periods": 25,
+    "maxPeriods": 25,
+    "onTime": 93,
+    "rating": 4.7,
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T025",
+    "name": "Amina Mwanga",
+    "email": "teacher25@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-005",
+    "assignedClassIds": [
+      "CLS-025"
+    ],
+    "subjects": [
+      "Mathematics"
+    ],
+    "periods": 14,
+    "maxPeriods": 25,
+    "onTime": 94,
+    "rating": 4,
+    "status": "ACTIVE",
+    "login": "Google SSO",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T026",
+    "name": "Joseph Juma",
+    "email": "teacher26@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-006",
+    "assignedClassIds": [
+      "CLS-026"
+    ],
+    "subjects": [
+      "English"
+    ],
+    "periods": 15,
+    "maxPeriods": 25,
+    "onTime": 95,
+    "rating": 4.1,
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T027",
+    "name": "Grace Massawe",
+    "email": "teacher27@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-007",
+    "assignedClassIds": [
+      "CLS-027"
+    ],
+    "subjects": [
+      "Kiswahili"
+    ],
+    "periods": 16,
+    "maxPeriods": 25,
+    "onTime": 96,
+    "rating": 4.2,
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T028",
+    "name": "Fatma Shayo",
+    "email": "teacher28@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-008",
+    "assignedClassIds": [
+      "CLS-028"
+    ],
+    "subjects": [
+      "AI Literacy"
+    ],
+    "periods": 17,
+    "maxPeriods": 25,
+    "onTime": 97,
+    "rating": 4.3,
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T029",
+    "name": "Peter Mollel",
+    "email": "teacher29@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-009",
+    "assignedClassIds": [
+      "CLS-029"
+    ],
+    "subjects": [
+      "Digital Citizenship"
+    ],
+    "periods": 18,
+    "maxPeriods": 25,
+    "onTime": 70,
+    "rating": 4.4,
+    "status": "ACTIVE",
+    "login": "Google SSO",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T030",
+    "name": "Neema Kimaro",
+    "email": "teacher30@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-010",
+    "assignedClassIds": [
+      "CLS-030"
+    ],
+    "subjects": [
+      "Lab Practicals"
+    ],
+    "periods": 19,
+    "maxPeriods": 25,
+    "onTime": 71,
+    "rating": 4.5,
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T031",
+    "name": "Baraka Nnko",
+    "email": "teacher31@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-001",
+    "assignedClassIds": [],
+    "subjects": [
+      "Basic Computer Skills"
+    ],
+    "periods": 20,
+    "maxPeriods": 25,
+    "onTime": 72,
+    "rating": 4.6,
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T032",
+    "name": "Zawadi Ali",
+    "email": "teacher32@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-002",
+    "assignedClassIds": [],
+    "subjects": [
+      "Advanced Computer"
+    ],
+    "periods": 21,
+    "maxPeriods": 25,
+    "onTime": 73,
+    "rating": 4.7,
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T033",
+    "name": "Juma Mushi",
+    "email": "teacher33@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-003",
+    "assignedClassIds": [],
+    "subjects": [
+      "Coding"
+    ],
+    "periods": 22,
+    "maxPeriods": 25,
+    "onTime": 74,
+    "rating": 4,
+    "status": "ACTIVE",
+    "login": "Google SSO",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T034",
+    "name": "Imani Augustino",
+    "email": "teacher34@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-004",
+    "assignedClassIds": [],
+    "subjects": [
+      "Science"
+    ],
+    "periods": 23,
+    "maxPeriods": 25,
+    "onTime": 75,
+    "rating": 4.1,
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T035",
+    "name": "Halima Hamisi",
+    "email": "teacher35@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-005",
+    "assignedClassIds": [],
+    "subjects": [
+      "Mathematics"
+    ],
+    "periods": 24,
+    "maxPeriods": 25,
+    "onTime": 76,
+    "rating": 4.2,
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T036",
+    "name": "Salma Mrema",
+    "email": "teacher36@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-006",
+    "assignedClassIds": [],
+    "subjects": [
+      "English"
+    ],
+    "periods": 25,
+    "maxPeriods": 25,
+    "onTime": 77,
+    "rating": 4.3,
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T037",
+    "name": "Rehema Said",
+    "email": "teacher37@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-007",
+    "assignedClassIds": [],
+    "subjects": [
+      "Kiswahili"
+    ],
+    "periods": 14,
+    "maxPeriods": 25,
+    "onTime": 78,
+    "rating": 4.4,
+    "status": "ACTIVE",
+    "login": "Google SSO",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T038",
+    "name": "Hassan Kweka",
+    "email": "teacher38@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-008",
+    "assignedClassIds": [],
+    "subjects": [
+      "AI Literacy"
+    ],
+    "periods": 15,
+    "maxPeriods": 25,
+    "onTime": 79,
+    "rating": 4.5,
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T039",
+    "name": "Mary Rashid",
+    "email": "teacher39@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-009",
+    "assignedClassIds": [],
+    "subjects": [
+      "Digital Citizenship"
+    ],
+    "periods": 16,
+    "maxPeriods": 25,
+    "onTime": 80,
+    "rating": 4.6,
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T040",
+    "name": "Daniel Lyimo",
+    "email": "teacher40@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-010",
+    "assignedClassIds": [],
+    "subjects": [
+      "Lab Practicals"
+    ],
+    "periods": 17,
+    "maxPeriods": 25,
+    "onTime": 81,
+    "rating": 4.7,
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T041",
+    "name": "Asha Mwanga",
+    "email": "teacher41@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-001",
+    "assignedClassIds": [],
+    "subjects": [
+      "Basic Computer Skills"
+    ],
+    "periods": 18,
+    "maxPeriods": 25,
+    "onTime": 82,
+    "rating": 4,
+    "status": "ACTIVE",
+    "login": "Google SSO",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T042",
+    "name": "Omari Juma",
+    "email": "teacher42@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-002",
+    "assignedClassIds": [],
+    "subjects": [
+      "Advanced Computer"
+    ],
+    "periods": 19,
+    "maxPeriods": 25,
+    "onTime": 83,
+    "rating": 4.1,
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T043",
+    "name": "Lucy Massawe",
+    "email": "teacher43@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-003",
+    "assignedClassIds": [],
+    "subjects": [
+      "Coding"
+    ],
+    "periods": 20,
+    "maxPeriods": 25,
+    "onTime": 84,
+    "rating": 4.2,
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T044",
+    "name": "Emmanuel Shayo",
+    "email": "teacher44@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-004",
+    "assignedClassIds": [],
+    "subjects": [
+      "Science"
+    ],
+    "periods": 21,
+    "maxPeriods": 25,
+    "onTime": 85,
+    "rating": 4.3,
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T045",
+    "name": "Farida Mollel",
+    "email": "teacher45@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-005",
+    "assignedClassIds": [],
+    "subjects": [
+      "Mathematics"
+    ],
+    "periods": 22,
+    "maxPeriods": 25,
+    "onTime": 86,
+    "rating": 4.4,
+    "status": "ACTIVE",
+    "login": "Google SSO",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T046",
+    "name": "John Kimaro",
+    "email": "teacher46@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-006",
+    "assignedClassIds": [],
+    "subjects": [
+      "English"
+    ],
+    "periods": 23,
+    "maxPeriods": 25,
+    "onTime": 87,
+    "rating": 4.5,
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T047",
+    "name": "Joyce Nnko",
+    "email": "teacher47@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-007",
+    "assignedClassIds": [],
+    "subjects": [
+      "Kiswahili"
+    ],
+    "periods": 24,
+    "maxPeriods": 25,
+    "onTime": 88,
+    "rating": 4.6,
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T048",
+    "name": "Kelvin Ali",
+    "email": "teacher48@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-008",
+    "assignedClassIds": [],
+    "subjects": [
+      "AI Literacy"
+    ],
+    "periods": 25,
+    "maxPeriods": 25,
+    "onTime": 89,
+    "rating": 4.7,
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T049",
+    "name": "Amina Mushi",
+    "email": "teacher49@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-009",
+    "assignedClassIds": [],
+    "subjects": [
+      "Digital Citizenship"
+    ],
+    "periods": 14,
+    "maxPeriods": 25,
+    "onTime": 90,
+    "rating": 4,
+    "status": "ACTIVE",
+    "login": "Google SSO",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-T050",
+    "name": "Joseph Augustino",
+    "email": "teacher50@example.com",
+    "role": "TEACHER",
+    "schoolId": "SCH-010",
+    "assignedClassIds": [],
+    "subjects": [
+      "Lab Practicals"
+    ],
+    "periods": 15,
+    "maxPeriods": 25,
+    "onTime": 91,
+    "rating": 4.1,
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  }
+]

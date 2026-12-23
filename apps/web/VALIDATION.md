@@ -1,4 +1,4 @@
-# M00.01 Validation Report
+# EduLearn Web Validation Report
 
 Date: 2026-12-23
 
@@ -6,28 +6,30 @@ Date: 2026-12-23
 
 | Check | Command | Result |
 | --- | --- | --- |
-| Dependency install | `npm install` | Passed |
 | TypeScript | `npm run typecheck` | Passed |
-| Lint | `npm run lint` | Passed |
-| Format | `npm run format:check` | Passed |
-| Tests | `npm run test` | 6 files, 10 tests passed |
+| Lint | `npm run lint` | 0 errors, 16 react-refresh warnings in `AppRouter.tsx` |
+| Tests | `npm run test` | 10 files, 16 tests passed |
 | Production build | `npm run build` | Passed |
-| Dev server | `npm run dev` | Started at `http://localhost:5173/` |
+| Dev server | `npm run dev` | `http://localhost:5173/` |
 
 ## Runtime checks
 
 | Check | Result |
 | --- | --- |
-| Home page `/` | Rendered welcome content, foundation cards, and shared layout |
-| Protected placeholder `/app` | Rendered workspace placeholder |
-| Unknown route | Rendered 404 page |
-| Language switch | English and Arabic content updated |
-| Arabic RTL | `document.documentElement.dir` became `rtl` |
-| Basic UI components | Button, Card, Loader/Error states rendered |
-| Backend health check | Client called `GET {VITE_API_BASE_URL}/health`. No backend was available, so the UI showed a safe unavailable state |
+| Sign in page | Reference auth layout, validation, password toggle, forgot-password link |
+| Platform admin login | Redirected to `/platform-admin/dashboard` with live counts |
+| Schools create | Created `Hope Valley Academy`; mock store persisted 11 schools |
+| School admin login | Dashboard and pupils table loaded; header search returned pupils and classes |
+| Principal | Dashboard KPIs and approvals page loaded |
+| Teacher | Dashboard, assigned-class attendance (7 pupils), blocked from school admin |
+| Content author | Studio loaded; review queue redirected to unauthorized |
+| Content reviewer | Review queue loaded; studio redirected to unauthorized |
+| Forgot password | Generic success message shown |
+| Unknown route | Page not found |
+| Mock API | MSW worker registered at `/mockServiceWorker.js` |
 
 ## Notes
 
-- Authentication and authorization are not implemented.
-- Business modules are out of scope for this milestone.
-- TypeScript is pinned to 6.0.x so ESLint type-aware tooling remains compatible.
+- Mock authentication is development-only and stores only the user id in sessionStorage.
+- Demo password `Demo@123` lives only in the mock handlers.
+- Production builds set `VITE_ENABLE_MOCK_API=false`.

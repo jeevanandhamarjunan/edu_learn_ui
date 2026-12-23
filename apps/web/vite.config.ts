@@ -29,8 +29,9 @@ export default defineConfig({
     setupFiles: ['./src/test/setup.ts'],
     css: true,
     env: {
-      VITE_API_BASE_URL: 'http://localhost:8080/api',
+      VITE_API_BASE_URL: '/api',
       VITE_APP_NAME: 'EduLearn',
+      VITE_ENABLE_MOCK_API: 'false',
     },
     coverage: {
       reporter: ['text', 'html'],

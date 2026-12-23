@@ -1,0 +1,41 @@
+{
+  "providers": [
+    {
+      "id": "AI-1",
+      "name": "EduLearn Voice",
+      "model": "voice-v2",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "AI-2",
+      "name": "EduLearn Video",
+      "model": "avatar-v1",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "AI-3",
+      "name": "Quiz Assist",
+      "model": "quiz-v3",
+      "status": "REVIEW"
+    }
+  ],
+  "events": [
+    {
+      "id": "EVT-1",
+      "type": "Blocked prompt",
+      "detail": "Personal data detected",
+      "severity": "HIGH"
+    },
+    {
+      "id": "EVT-2",
+      "type": "Low confidence",
+      "detail": "Science fact check",
+      "severity": "MEDIUM"
+    }
+  ],
+  "policy": {
+    "requireHumanReview": true,
+    "showAiLabel": true,
+    "blockPersonalData": true
+  }
+}

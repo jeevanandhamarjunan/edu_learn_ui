@@ -1,0 +1,68 @@
+import { Permission } from '@/constants/permissions'
+import { UserRole, type UserRole as Role } from '@/constants/roles'
+
+const all = Object.values(Permission)
+
+export const ROLE_PERMISSIONS: Record<Role, Permission[]> = {
+  [UserRole.PLATFORM_ADMIN]: all,
+  [UserRole.SCHOOL_ADMIN]: [
+    Permission.VIEW_DASHBOARD,
+    Permission.VIEW_SCHOOLS,
+    Permission.UPDATE_SCHOOL,
+    Permission.VIEW_USERS,
+    Permission.MANAGE_USERS,
+    Permission.VIEW_STUDENTS,
+    Permission.MANAGE_STUDENTS,
+    Permission.VIEW_TEACHERS,
+    Permission.MANAGE_TEACHERS,
+    Permission.VIEW_CLASSES,
+    Permission.MANAGE_CLASSES,
+    Permission.VIEW_CURRICULUM,
+    Permission.CREATE_CONTENT,
+    Permission.EDIT_CONTENT,
+    Permission.VIEW_REPORTS,
+    Permission.MANAGE_SETTINGS,
+    Permission.MANAGE_LABS,
+    Permission.MANAGE_HELPDESK,
+    Permission.MANAGE_NOTIFICATIONS,
+    Permission.MANAGE_PROFILE,
+    Permission.MANAGE_FINANCE,
+    Permission.MANAGE_ASSESSMENTS,
+    Permission.MANAGE_ATTENDANCE,
+  ],
+  [UserRole.PRINCIPAL]: [
+    Permission.VIEW_DASHBOARD,
+    Permission.VIEW_TEACHERS,
+    Permission.VIEW_CLASSES,
+    Permission.VIEW_STUDENTS,
+    Permission.VIEW_REPORTS,
+    Permission.MANAGE_APPROVALS,
+    Permission.VIEW_CURRICULUM,
+    Permission.MANAGE_PROFILE,
+  ],
+  [UserRole.TEACHER]: [
+    Permission.VIEW_DASHBOARD,
+    Permission.VIEW_CLASSES,
+    Permission.VIEW_STUDENTS,
+    Permission.MANAGE_ATTENDANCE,
+    Permission.MANAGE_ASSESSMENTS,
+    Permission.VIEW_CURRICULUM,
+    Permission.MANAGE_PROFILE,
+    Permission.MANAGE_NOTIFICATIONS,
+  ],
+  [UserRole.CONTENT_AUTHOR]: [
+    Permission.VIEW_DASHBOARD,
+    Permission.VIEW_CURRICULUM,
+    Permission.CREATE_CONTENT,
+    Permission.EDIT_CONTENT,
+    Permission.MANAGE_PROFILE,
+  ],
+  [UserRole.CONTENT_REVIEWER]: [
+    Permission.VIEW_DASHBOARD,
+    Permission.VIEW_CURRICULUM,
+    Permission.REVIEW_CONTENT,
+    Permission.APPROVE_CONTENT,
+    Permission.PUBLISH_CONTENT,
+    Permission.MANAGE_PROFILE,
+  ],
+}

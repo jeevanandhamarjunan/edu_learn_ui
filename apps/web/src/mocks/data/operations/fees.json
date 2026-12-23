@@ -1,0 +1,322 @@
+[
+  {
+    "id": "FEE-001",
+    "studentId": "STU-001",
+    "schoolId": "SCH-001",
+    "amount": 25000,
+    "status": "DUE",
+    "dueDate": "2026-12-31"
+  },
+  {
+    "id": "FEE-002",
+    "studentId": "STU-002",
+    "schoolId": "SCH-002",
+    "amount": 30000,
+    "status": "PAID",
+    "dueDate": "2026-12-31"
+  },
+  {
+    "id": "FEE-003",
+    "studentId": "STU-003",
+    "schoolId": "SCH-003",
+    "amount": 35000,
+    "status": "PAID",
+    "dueDate": "2026-12-31"
+  },
+  {
+    "id": "FEE-004",
+    "studentId": "STU-004",
+    "schoolId": "SCH-004",
+    "amount": 40000,
+    "status": "PAID",
+    "dueDate": "2026-12-31"
+  },
+  {
+    "id": "FEE-005",
+    "studentId": "STU-005",
+    "schoolId": "SCH-005",
+    "amount": 45000,
+    "status": "DUE",
+    "dueDate": "2026-12-31"
+  },
+  {
+    "id": "FEE-006",
+    "studentId": "STU-006",
+    "schoolId": "SCH-006",
+    "amount": 25000,
+    "status": "PAID",
+    "dueDate": "2026-12-31"
+  },
+  {
+    "id": "FEE-007",
+    "studentId": "STU-007",
+    "schoolId": "SCH-007",
+    "amount": 30000,
+    "status": "PAID",
+    "dueDate": "2026-12-31"
+  },
+  {
+    "id": "FEE-008",
+    "studentId": "STU-008",
+    "schoolId": "SCH-008",
+    "amount": 35000,
+    "status": "PAID",
+    "dueDate": "2026-12-31"
+  },
+  {
+    "id": "FEE-009",
+    "studentId": "STU-009",
+    "schoolId": "SCH-009",
+    "amount": 40000,
+    "status": "DUE",
+    "dueDate": "2026-12-31"
+  },
+  {
+    "id": "FEE-010",
+    "studentId": "STU-010",
+    "schoolId": "SCH-010",
+    "amount": 45000,
+    "status": "PAID",
+    "dueDate": "2026-12-31"
+  },
+  {
+    "id": "FEE-011",
+    "studentId": "STU-011",
+    "schoolId": "SCH-001",
+    "amount": 25000,
+    "status": "PAID",
+    "dueDate": "2026-12-31"
+  },
+  {
+    "id": "FEE-012",
+    "studentId": "STU-012",
+    "schoolId": "SCH-002",
+    "amount": 30000,
+    "status": "PAID",
+    "dueDate": "2026-12-31"
+  },
+  {
+    "id": "FEE-013",
+    "studentId": "STU-013",
+    "schoolId": "SCH-003",
+    "amount": 35000,
+    "status": "DUE",
+    "dueDate": "2026-12-31"
+  },
+  {
+    "id": "FEE-014",
+    "studentId": "STU-014",
+    "schoolId": "SCH-004",
+    "amount": 40000,
+    "status": "PAID",
+    "dueDate": "2026-12-31"
+  },
+  {
+    "id": "FEE-015",
+    "studentId": "STU-015",
+    "schoolId": "SCH-005",
+    "amount": 45000,
+    "status": "PAID",
+    "dueDate": "2026-12-31"
+  },
+  {
+    "id": "FEE-016",
+    "studentId": "STU-016",
+    "schoolId": "SCH-006",
+    "amount": 25000,
+    "status": "PAID",
+    "dueDate": "2026-12-31"
+  },
+  {
+    "id": "FEE-017",
+    "studentId": "STU-017",
+    "schoolId": "SCH-007",
+    "amount": 30000,
+    "status": "DUE",
+    "dueDate": "2026-12-31"
+  },
+  {
+    "id": "FEE-018",
+    "studentId": "STU-018",
+    "schoolId": "SCH-008",
+    "amount": 35000,
+    "status": "PAID",
+    "dueDate": "2026-12-31"
+  },
+  {
+    "id": "FEE-019",
+    "studentId": "STU-019",
+    "schoolId": "SCH-009",
+    "amount": 40000,
+    "status": "PAID",
+    "dueDate": "2026-12-31"
+  },
+  {
+    "id": "FEE-020",
+    "studentId": "STU-020",
+    "schoolId": "SCH-010",
+    "amount": 45000,
+    "status": "PAID",
+    "dueDate": "2026-12-31"
+  },
+  {
+    "id": "FEE-021",
+    "studentId": "STU-021",
+    "schoolId": "SCH-001",
+    "amount": 25000,
+    "status": "DUE",
+    "dueDate": "2026-12-31"
+  },
+  {
+    "id": "FEE-022",
+    "studentId": "STU-022",
+    "schoolId": "SCH-002",
+    "amount": 30000,
+    "status": "PAID",
+    "dueDate": "2026-12-31"
+  },
+  {
+    "id": "FEE-023",
+    "studentId": "STU-023",
+    "schoolId": "SCH-003",
+    "amount": 35000,
+    "status": "PAID",
+    "dueDate": "2026-12-31"
+  },
+  {
+    "id": "FEE-024",
+    "studentId": "STU-024",
+    "schoolId": "SCH-004",
+    "amount": 40000,
+    "status": "PAID",
+    "dueDate": "2026-12-31"
+  },
+  {
+    "id": "FEE-025",
+    "studentId": "STU-025",
+    "schoolId": "SCH-005",
+    "amount": 45000,
+    "status": "DUE",
+    "dueDate": "2026-12-31"
+  },
+  {
+    "id": "FEE-026",
+    "studentId": "STU-026",
+    "schoolId": "SCH-006",
+    "amount": 25000,
+    "status": "PAID",
+    "dueDate": "2026-12-31"
+  },
+  {
+    "id": "FEE-027",
+    "studentId": "STU-027",
+    "schoolId": "SCH-007",
+    "amount": 30000,
+    "status": "PAID",
+    "dueDate": "2026-12-31"
+  },
+  {
+    "id": "FEE-028",
+    "studentId": "STU-028",
+    "schoolId": "SCH-008",
+    "amount": 35000,
+    "status": "PAID",
+    "dueDate": "2026-12-31"
+  },
+  {
+    "id": "FEE-029",
+    "studentId": "STU-029",
+    "schoolId": "SCH-009",
+    "amount": 40000,
+    "status": "DUE",
+    "dueDate": "2026-12-31"
+  },
+  {
+    "id": "FEE-030",
+    "studentId": "STU-030",
+    "schoolId": "SCH-010",
+    "amount": 45000,
+    "status": "PAID",
+    "dueDate": "2026-12-31"
+  },
+  {
+    "id": "FEE-031",
+    "studentId": "STU-031",
+    "schoolId": "SCH-001",
+    "amount": 25000,
+    "status": "PAID",
+    "dueDate": "2026-12-31"
+  },
+  {
+    "id": "FEE-032",
+    "studentId": "STU-032",
+    "schoolId": "SCH-002",
+    "amount": 30000,
+    "status": "PAID",
+    "dueDate": "2026-12-31"
+  },
+  {
+    "id": "FEE-033",
+    "studentId": "STU-033",
+    "schoolId": "SCH-003",
+    "amount": 35000,
+    "status": "DUE",
+    "dueDate": "2026-12-31"
+  },
+  {
+    "id": "FEE-034",
+    "studentId": "STU-034",
+    "schoolId": "SCH-004",
+    "amount": 40000,
+    "status": "PAID",
+    "dueDate": "2026-12-31"
+  },
+  {
+    "id": "FEE-035",
+    "studentId": "STU-035",
+    "schoolId": "SCH-005",
+    "amount": 45000,
+    "status": "PAID",
+    "dueDate": "2026-12-31"
+  },
+  {
+    "id": "FEE-036",
+    "studentId": "STU-036",
+    "schoolId": "SCH-006",
+    "amount": 25000,
+    "status": "PAID",
+    "dueDate": "2026-12-31"
+  },
+  {
+    "id": "FEE-037",
+    "studentId": "STU-037",
+    "schoolId": "SCH-007",
+    "amount": 30000,
+    "status": "DUE",
+    "dueDate": "2026-12-31"
+  },
+  {
+    "id": "FEE-038",
+    "studentId": "STU-038",
+    "schoolId": "SCH-008",
+    "amount": 35000,
+    "status": "PAID",
+    "dueDate": "2026-12-31"
+  },
+  {
+    "id": "FEE-039",
+    "studentId": "STU-039",
+    "schoolId": "SCH-009",
+    "amount": 40000,
+    "status": "PAID",
+    "dueDate": "2026-12-31"
+  },
+  {
+    "id": "FEE-040",
+    "studentId": "STU-040",
+    "schoolId": "SCH-010",
+    "amount": 45000,
+    "status": "PAID",
+    "dueDate": "2026-12-31"
+  }
+]

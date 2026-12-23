@@ -1,0 +1,26 @@
+[
+  {
+    "id": "PLATFORM_ADMIN",
+    "name": "Platform Admin"
+  },
+  {
+    "id": "SCHOOL_ADMIN",
+    "name": "School Admin"
+  },
+  {
+    "id": "PRINCIPAL",
+    "name": "Principal / Head Teacher"
+  },
+  {
+    "id": "TEACHER",
+    "name": "Teacher / Lab Instructor"
+  },
+  {
+    "id": "CONTENT_AUTHOR",
+    "name": "Content Author"
+  },
+  {
+    "id": "CONTENT_REVIEWER",
+    "name": "Content Reviewer"
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "TKT-001",
+    "title": "Cannot sync lab server",
+    "schoolId": "SCH-001",
+    "requester": "Fatma Mushi",
+    "priority": "LOW",
+    "status": "OPEN",
+    "createdAt": "2026-12-01T08:00:00Z"
+  },
+  {
+    "id": "TKT-002",
+    "title": "Projector not working",
+    "schoolId": "SCH-002",
+    "requester": "Baraka Nnko",
+    "priority": "MEDIUM",
+    "status": "IN_PROGRESS",
+    "createdAt": "2026-12-02T08:00:00Z"
+  },
+  {
+    "id": "TKT-003",
+    "title": "Password reset",
+    "schoolId": "SCH-003",
+    "requester": "Peter Augustino",
+    "priority": "HIGH",
+    "status": "RESOLVED",
+    "createdAt": "2026-12-03T08:00:00Z"
+  },
+  {
+    "id": "TKT-004",
+    "title": "Missing lesson audio",
+    "schoolId": "SCH-004",
+    "requester": "Zawadi Ali",
+    "priority": "LOW",
+    "status": "OPEN",
+    "createdAt": "2026-12-04T08:00:00Z"
+  },
+  {
+    "id": "TKT-005",
+    "title": "Cannot sync lab server",
+    "schoolId": "SCH-005",
+    "requester": "Neema Hamisi",
+    "priority": "MEDIUM",
+    "status": "IN_PROGRESS",
+    "createdAt": "2026-12-05T08:00:00Z"
+  },
+  {
+    "id": "TKT-006",
+    "title": "Projector not working",
+    "schoolId": "SCH-006",
+    "requester": "Juma Mushi",
+    "priority": "HIGH",
+    "status": "RESOLVED",
+    "createdAt": "2026-12-06T08:00:00Z"
+  },
+  {
+    "id": "TKT-007",
+    "title": "Password reset",
+    "schoolId": "SCH-007",
+    "requester": "Baraka Mrema",
+    "priority": "LOW",
+    "status": "OPEN",
+    "createdAt": "2026-12-07T08:00:00Z"
+  },
+  {
+    "id": "TKT-008",
+    "title": "Missing lesson audio",
+    "schoolId": "SCH-008",
+    "requester": "Imani Augustino",
+    "priority": "MEDIUM",
+    "status": "IN_PROGRESS",
+    "createdAt": "2026-12-08T08:00:00Z"
+  },
+  {
+    "id": "TKT-009",
+    "title": "Cannot sync lab server",
+    "schoolId": "SCH-009",
+    "requester": "Zawadi Said",
+    "priority": "HIGH",
+    "status": "RESOLVED",
+    "createdAt": "2026-12-09T08:00:00Z"
+  },
+  {
+    "id": "TKT-010",
+    "title": "Projector not working",
+    "schoolId": "SCH-010",
+    "requester": "Halima Hamisi",
+    "priority": "LOW",
+    "status": "OPEN",
+    "createdAt": "2026-12-10T08:00:00Z"
+  },
+  {
+    "id": "TKT-011",
+    "title": "Password reset",
+    "schoolId": "SCH-001",
+    "requester": "Juma Kweka",
+    "priority": "MEDIUM",
+    "status": "IN_PROGRESS",
+    "createdAt": "2026-12-11T08:00:00Z"
+  },
+  {
+    "id": "TKT-012",
+    "title": "Missing lesson audio",
+    "schoolId": "SCH-002",
+    "requester": "Salma Mrema",
+    "priority": "HIGH",
+    "status": "RESOLVED",
+    "createdAt": "2026-12-12T08:00:00Z"
+  }
+]

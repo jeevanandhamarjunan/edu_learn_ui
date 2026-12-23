@@ -1,0 +1,182 @@
+[
+  {
+    "id": "CRS-001",
+    "title": "Basic Computer Skills · Level 1",
+    "subjectId": "SUB-001",
+    "track": "ICT",
+    "grade": "Grade 1A",
+    "lessons": 5,
+    "status": "PUBLISHED"
+  },
+  {
+    "id": "CRS-002",
+    "title": "Advanced Computer · Level 2",
+    "subjectId": "SUB-002",
+    "track": "ICT",
+    "grade": "Grade 2A",
+    "lessons": 5,
+    "status": "PUBLISHED"
+  },
+  {
+    "id": "CRS-003",
+    "title": "Coding · Level 3",
+    "subjectId": "SUB-003",
+    "track": "Coding",
+    "grade": "Grade 3B",
+    "lessons": 5,
+    "status": "PUBLISHED"
+  },
+  {
+    "id": "CRS-004",
+    "title": "Science · Level 1",
+    "subjectId": "SUB-004",
+    "track": "Science",
+    "grade": "Grade 4B",
+    "lessons": 5,
+    "status": "PUBLISHED"
+  },
+  {
+    "id": "CRS-005",
+    "title": "Mathematics · Level 2",
+    "subjectId": "SUB-005",
+    "track": "Maths",
+    "grade": "Grade 5A",
+    "lessons": 5,
+    "status": "PUBLISHED"
+  },
+  {
+    "id": "CRS-006",
+    "title": "English · Level 3",
+    "subjectId": "SUB-006",
+    "track": "Language",
+    "grade": "Grade 6A",
+    "lessons": 5,
+    "status": "PUBLISHED"
+  },
+  {
+    "id": "CRS-007",
+    "title": "Kiswahili · Level 1",
+    "subjectId": "SUB-007",
+    "track": "Language",
+    "grade": "Form I",
+    "lessons": 5,
+    "status": "PUBLISHED"
+  },
+  {
+    "id": "CRS-008",
+    "title": "AI Literacy · Level 2",
+    "subjectId": "SUB-008",
+    "track": "AI",
+    "grade": "Form II",
+    "lessons": 5,
+    "status": "PUBLISHED"
+  },
+  {
+    "id": "CRS-009",
+    "title": "Digital Citizenship · Level 3",
+    "subjectId": "SUB-009",
+    "track": "ICT",
+    "grade": "Grade 1A",
+    "lessons": 5,
+    "status": "PUBLISHED"
+  },
+  {
+    "id": "CRS-010",
+    "title": "Lab Practicals · Level 1",
+    "subjectId": "SUB-010",
+    "track": "Lab",
+    "grade": "Grade 2A",
+    "lessons": 5,
+    "status": "PUBLISHED"
+  },
+  {
+    "id": "CRS-011",
+    "title": "Basic Computer Skills · Level 2",
+    "subjectId": "SUB-001",
+    "track": "ICT",
+    "grade": "Grade 3B",
+    "lessons": 5,
+    "status": "PUBLISHED"
+  },
+  {
+    "id": "CRS-012",
+    "title": "Advanced Computer · Level 3",
+    "subjectId": "SUB-002",
+    "track": "ICT",
+    "grade": "Grade 4B",
+    "lessons": 5,
+    "status": "PUBLISHED"
+  },
+  {
+    "id": "CRS-013",
+    "title": "Coding · Level 1",
+    "subjectId": "SUB-003",
+    "track": "Coding",
+    "grade": "Grade 5A",
+    "lessons": 5,
+    "status": "PUBLISHED"
+  },
+  {
+    "id": "CRS-014",
+    "title": "Science · Level 2",
+    "subjectId": "SUB-004",
+    "track": "Science",
+    "grade": "Grade 6A",
+    "lessons": 5,
+    "status": "PUBLISHED"
+  },
+  {
+    "id": "CRS-015",
+    "title": "Mathematics · Level 3",
+    "subjectId": "SUB-005",
+    "track": "Maths",
+    "grade": "Form I",
+    "lessons": 5,
+    "status": "PUBLISHED"
+  },
+  {
+    "id": "CRS-016",
+    "title": "English · Level 1",
+    "subjectId": "SUB-006",
+    "track": "Language",
+    "grade": "Form II",
+    "lessons": 5,
+    "status": "PUBLISHED"
+  },
+  {
+    "id": "CRS-017",
+    "title": "Kiswahili · Level 2",
+    "subjectId": "SUB-007",
+    "track": "Language",
+    "grade": "Grade 1A",
+    "lessons": 5,
+    "status": "PUBLISHED"
+  },
+  {
+    "id": "CRS-018",
+    "title": "AI Literacy · Level 3",
+    "subjectId": "SUB-008",
+    "track": "AI",
+    "grade": "Grade 2A",
+    "lessons": 5,
+    "status": "PUBLISHED"
+  },
+  {
+    "id": "CRS-019",
+    "title": "Digital Citizenship · Level 1",
+    "subjectId": "SUB-009",
+    "track": "ICT",
+    "grade": "Grade 3B",
+    "lessons": 5,
+    "status": "PUBLISHED"
+  },
+  {
+    "id": "CRS-020",
+    "title": "Lab Practicals · Level 2",
+    "subjectId": "SUB-010",
+    "track": "Lab",
+    "grade": "Grade 4B",
+    "lessons": 5,
+    "status": "PUBLISHED"
+  }
+]

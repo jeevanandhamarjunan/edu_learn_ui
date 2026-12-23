@@ -1,0 +1,122 @@
+[
+  {
+    "id": "ASN-001",
+    "title": "Grade 1A homework 1",
+    "classId": "CLS-001",
+    "dueDate": "2026-12-28",
+    "submissions": 10,
+    "status": "OPEN"
+  },
+  {
+    "id": "ASN-002",
+    "title": "Grade 2A homework 2",
+    "classId": "CLS-002",
+    "dueDate": "2026-12-28",
+    "submissions": 11,
+    "status": "OPEN"
+  },
+  {
+    "id": "ASN-003",
+    "title": "Grade 3B homework 3",
+    "classId": "CLS-003",
+    "dueDate": "2026-12-28",
+    "submissions": 12,
+    "status": "OPEN"
+  },
+  {
+    "id": "ASN-004",
+    "title": "Grade 4B homework 4",
+    "classId": "CLS-004",
+    "dueDate": "2026-12-28",
+    "submissions": 13,
+    "status": "OPEN"
+  },
+  {
+    "id": "ASN-005",
+    "title": "Grade 5A homework 5",
+    "classId": "CLS-005",
+    "dueDate": "2026-12-28",
+    "submissions": 14,
+    "status": "OPEN"
+  },
+  {
+    "id": "ASN-006",
+    "title": "Grade 6A homework 6",
+    "classId": "CLS-006",
+    "dueDate": "2026-12-28",
+    "submissions": 15,
+    "status": "OPEN"
+  },
+  {
+    "id": "ASN-007",
+    "title": "Form I homework 7",
+    "classId": "CLS-007",
+    "dueDate": "2026-12-28",
+    "submissions": 16,
+    "status": "OPEN"
+  },
+  {
+    "id": "ASN-008",
+    "title": "Form II homework 8",
+    "classId": "CLS-008",
+    "dueDate": "2026-12-28",
+    "submissions": 17,
+    "status": "OPEN"
+  },
+  {
+    "id": "ASN-009",
+    "title": "Grade 1A-2 homework 9",
+    "classId": "CLS-009",
+    "dueDate": "2026-12-28",
+    "submissions": 18,
+    "status": "OPEN"
+  },
+  {
+    "id": "ASN-010",
+    "title": "Grade 2A-2 homework 10",
+    "classId": "CLS-010",
+    "dueDate": "2026-12-28",
+    "submissions": 19,
+    "status": "OPEN"
+  },
+  {
+    "id": "ASN-011",
+    "title": "Grade 3B-2 homework 11",
+    "classId": "CLS-011",
+    "dueDate": "2026-12-28",
+    "submissions": 20,
+    "status": "OPEN"
+  },
+  {
+    "id": "ASN-012",
+    "title": "Grade 4B-2 homework 12",
+    "classId": "CLS-012",
+    "dueDate": "2026-12-28",
+    "submissions": 21,
+    "status": "OPEN"
+  },
+  {
+    "id": "ASN-013",
+    "title": "Grade 5A-2 homework 13",
+    "classId": "CLS-013",
+    "dueDate": "2026-12-28",
+    "submissions": 10,
+    "status": "OPEN"
+  },
+  {
+    "id": "ASN-014",
+    "title": "Grade 6A-2 homework 14",
+    "classId": "CLS-014",
+    "dueDate": "2026-12-28",
+    "submissions": 11,
+    "status": "OPEN"
+  },
+  {
+    "id": "ASN-015",
+    "title": "Form I-2 homework 15",
+    "classId": "CLS-015",
+    "dueDate": "2026-12-28",
+    "submissions": 12,
+    "status": "OPEN"
+  }
+]

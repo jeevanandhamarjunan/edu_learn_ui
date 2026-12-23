@@ -1,0 +1,182 @@
+[
+  {
+    "id": "TT-0-0",
+    "day": "Mon",
+    "time": "08:00",
+    "classId": "CLS-001",
+    "className": "Grade 1A",
+    "subject": "Basic Computer Skills",
+    "room": "Lab 1"
+  },
+  {
+    "id": "TT-0-1",
+    "day": "Mon",
+    "time": "09:20",
+    "classId": "CLS-002",
+    "className": "Grade 2A",
+    "subject": "Advanced Computer",
+    "room": "Room 4"
+  },
+  {
+    "id": "TT-0-2",
+    "day": "Mon",
+    "time": "10:30",
+    "classId": "CLS-003",
+    "className": "Grade 3B",
+    "subject": "Coding",
+    "room": "Lab 1"
+  },
+  {
+    "id": "TT-0-3",
+    "day": "Mon",
+    "time": "14:00",
+    "classId": "CLS-004",
+    "className": "Grade 4B",
+    "subject": "Science",
+    "room": "Room 4"
+  },
+  {
+    "id": "TT-1-0",
+    "day": "Tue",
+    "time": "08:00",
+    "classId": "CLS-002",
+    "className": "Grade 2A",
+    "subject": "Advanced Computer",
+    "room": "Lab 1"
+  },
+  {
+    "id": "TT-1-1",
+    "day": "Tue",
+    "time": "09:20",
+    "classId": "CLS-003",
+    "className": "Grade 3B",
+    "subject": "Coding",
+    "room": "Room 4"
+  },
+  {
+    "id": "TT-1-2",
+    "day": "Tue",
+    "time": "10:30",
+    "classId": "CLS-004",
+    "className": "Grade 4B",
+    "subject": "Science",
+    "room": "Lab 1"
+  },
+  {
+    "id": "TT-1-3",
+    "day": "Tue",
+    "time": "14:00",
+    "classId": "CLS-005",
+    "className": "Grade 5A",
+    "subject": "Mathematics",
+    "room": "Room 4"
+  },
+  {
+    "id": "TT-2-0",
+    "day": "Wed",
+    "time": "08:00",
+    "classId": "CLS-003",
+    "className": "Grade 3B",
+    "subject": "Coding",
+    "room": "Lab 1"
+  },
+  {
+    "id": "TT-2-1",
+    "day": "Wed",
+    "time": "09:20",
+    "classId": "CLS-004",
+    "className": "Grade 4B",
+    "subject": "Science",
+    "room": "Room 4"
+  },
+  {
+    "id": "TT-2-2",
+    "day": "Wed",
+    "time": "10:30",
+    "classId": "CLS-005",
+    "className": "Grade 5A",
+    "subject": "Mathematics",
+    "room": "Lab 1"
+  },
+  {
+    "id": "TT-2-3",
+    "day": "Wed",
+    "time": "14:00",
+    "classId": "CLS-006",
+    "className": "Grade 6A",
+    "subject": "English",
+    "room": "Room 4"
+  },
+  {
+    "id": "TT-3-0",
+    "day": "Thu",
+    "time": "08:00",
+    "classId": "CLS-004",
+    "className": "Grade 4B",
+    "subject": "Science",
+    "room": "Lab 1"
+  },
+  {
+    "id": "TT-3-1",
+    "day": "Thu",
+    "time": "09:20",
+    "classId": "CLS-005",
+    "className": "Grade 5A",
+    "subject": "Mathematics",
+    "room": "Room 4"
+  },
+  {
+    "id": "TT-3-2",
+    "day": "Thu",
+    "time": "10:30",
+    "classId": "CLS-006",
+    "className": "Grade 6A",
+    "subject": "English",
+    "room": "Lab 1"
+  },
+  {
+    "id": "TT-3-3",
+    "day": "Thu",
+    "time": "14:00",
+    "classId": "CLS-007",
+    "className": "Form I",
+    "subject": "Kiswahili",
+    "room": "Room 4"
+  },
+  {
+    "id": "TT-4-0",
+    "day": "Fri",
+    "time": "08:00",
+    "classId": "CLS-005",
+    "className": "Grade 5A",
+    "subject": "Mathematics",
+    "room": "Lab 1"
+  },
+  {
+    "id": "TT-4-1",
+    "day": "Fri",
+    "time": "09:20",
+    "classId": "CLS-006",
+    "className": "Grade 6A",
+    "subject": "English",
+    "room": "Room 4"
+  },
+  {
+    "id": "TT-4-2",
+    "day": "Fri",
+    "time": "10:30",
+    "classId": "CLS-007",
+    "className": "Form I",
+    "subject": "Kiswahili",
+    "room": "Lab 1"
+  },
+  {
+    "id": "TT-4-3",
+    "day": "Fri",
+    "time": "14:00",
+    "classId": "CLS-008",
+    "className": "Form II",
+    "subject": "AI Literacy",
+    "room": "Room 4"
+  }
+]

@@ -1,0 +1,146 @@
+[
+  {
+    "id": "MSG-001",
+    "from": "Halima Petro",
+    "to": "Neema Hamisi",
+    "subject": "Class update",
+    "body": "Please review this message and respond if needed.",
+    "status": "PENDING_MODERATION",
+    "schoolId": "SCH-001"
+  },
+  {
+    "id": "MSG-002",
+    "from": "Fatma Mushi",
+    "to": "Juma Mushi",
+    "subject": "Lab booking",
+    "body": "Please review this message and respond if needed.",
+    "status": "DELIVERED",
+    "schoolId": "SCH-002"
+  },
+  {
+    "id": "MSG-003",
+    "from": "Baraka Nnko",
+    "to": "Baraka Mrema",
+    "subject": "Review comment",
+    "body": "Please review this message and respond if needed.",
+    "status": "DELIVERED",
+    "schoolId": "SCH-003"
+  },
+  {
+    "id": "MSG-004",
+    "from": "Peter Augustino",
+    "to": "Imani Augustino",
+    "subject": "Parent note",
+    "body": "Please review this message and respond if needed.",
+    "status": "DELIVERED",
+    "schoolId": "SCH-004"
+  },
+  {
+    "id": "MSG-005",
+    "from": "Zawadi Ali",
+    "to": "Zawadi Said",
+    "subject": "Class update",
+    "body": "Please review this message and respond if needed.",
+    "status": "PENDING_MODERATION",
+    "schoolId": "SCH-005"
+  },
+  {
+    "id": "MSG-006",
+    "from": "Neema Hamisi",
+    "to": "Halima Hamisi",
+    "subject": "Lab booking",
+    "body": "Please review this message and respond if needed.",
+    "status": "DELIVERED",
+    "schoolId": "SCH-006"
+  },
+  {
+    "id": "MSG-007",
+    "from": "Juma Mushi",
+    "to": "Juma Kweka",
+    "subject": "Review comment",
+    "body": "Please review this message and respond if needed.",
+    "status": "DELIVERED",
+    "schoolId": "SCH-007"
+  },
+  {
+    "id": "MSG-008",
+    "from": "Baraka Mrema",
+    "to": "Salma Mrema",
+    "subject": "Parent note",
+    "body": "Please review this message and respond if needed.",
+    "status": "DELIVERED",
+    "schoolId": "SCH-008"
+  },
+  {
+    "id": "MSG-009",
+    "from": "Imani Augustino",
+    "to": "Imani Rashid",
+    "subject": "Class update",
+    "body": "Please review this message and respond if needed.",
+    "status": "PENDING_MODERATION",
+    "schoolId": "SCH-009"
+  },
+  {
+    "id": "MSG-010",
+    "from": "Zawadi Said",
+    "to": "Rehema Said",
+    "subject": "Lab booking",
+    "body": "Please review this message and respond if needed.",
+    "status": "DELIVERED",
+    "schoolId": "SCH-010"
+  },
+  {
+    "id": "MSG-011",
+    "from": "Halima Hamisi",
+    "to": "Halima Lyimo",
+    "subject": "Review comment",
+    "body": "Please review this message and respond if needed.",
+    "status": "DELIVERED",
+    "schoolId": "SCH-001"
+  },
+  {
+    "id": "MSG-012",
+    "from": "Juma Kweka",
+    "to": "Hassan Kweka",
+    "subject": "Parent note",
+    "body": "Please review this message and respond if needed.",
+    "status": "DELIVERED",
+    "schoolId": "SCH-002"
+  },
+  {
+    "id": "MSG-013",
+    "from": "Salma Mrema",
+    "to": "Salma Mwanga",
+    "subject": "Class update",
+    "body": "Please review this message and respond if needed.",
+    "status": "PENDING_MODERATION",
+    "schoolId": "SCH-003"
+  },
+  {
+    "id": "MSG-014",
+    "from": "Imani Rashid",
+    "to": "Mary Rashid",
+    "subject": "Lab booking",
+    "body": "Please review this message and respond if needed.",
+    "status": "DELIVERED",
+    "schoolId": "SCH-004"
+  },
+  {
+    "id": "MSG-015",
+    "from": "Rehema Said",
+    "to": "Joseph Kimaro",
+    "subject": "Review comment",
+    "body": "Please review this message and respond if needed.",
+    "status": "DELIVERED",
+    "schoolId": "SCH-005"
+  },
+  {
+    "id": "MSG-016",
+    "from": "Halima Lyimo",
+    "to": "Joseph Augustino",
+    "subject": "Parent note",
+    "body": "Please review this message and respond if needed.",
+    "status": "DELIVERED",
+    "schoolId": "SCH-006"
+  }
+]

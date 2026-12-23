@@ -1,7 +1,6 @@
 import { NavLink } from 'react-router'
 import { useTranslation } from 'react-i18next'
 import { LanguageSwitcher } from '@/components/layout/LanguageSwitcher'
-import { ROUTES } from '@/constants/routes'
 import { useUiConfig } from '@/hooks/useUiConfig'
 import { cn } from '@/utils/cn'
 import styles from './Header.module.css'
@@ -13,12 +12,12 @@ export function Header() {
   return (
     <header className={styles.header}>
       <div className={styles.inner}>
-        <NavLink to={ROUTES.home} className={styles.brand}>
+        <NavLink to="/auth/sign-in" className={styles.brand}>
           {appName}
         </NavLink>
         <nav className={styles.nav} aria-label={t('app.name')}>
           <NavLink
-            to={ROUTES.home}
+            to="/auth/sign-in"
             className={({ isActive }) =>
               cn(styles.link, isActive && styles.active)
             }
@@ -27,7 +26,7 @@ export function Header() {
             {t('nav.home')}
           </NavLink>
           <NavLink
-            to={ROUTES.workspace}
+            to="/profile"
             className={({ isActive }) =>
               cn(styles.link, isActive && styles.active)
             }

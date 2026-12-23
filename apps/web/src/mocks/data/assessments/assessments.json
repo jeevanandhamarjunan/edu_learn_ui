@@ -1,0 +1,272 @@
+[
+  {
+    "id": "ASM-001",
+    "title": "Forever loop check",
+    "classId": "CLS-001",
+    "subjectId": "SUB-001",
+    "questionCount": 8,
+    "status": "DRAFT",
+    "averageScore": 55
+  },
+  {
+    "id": "ASM-002",
+    "title": "Excel SUM check",
+    "classId": "CLS-002",
+    "subjectId": "SUB-002",
+    "questionCount": 9,
+    "status": "PUBLISHED",
+    "averageScore": 56
+  },
+  {
+    "id": "ASM-003",
+    "title": "Heat transfer check",
+    "classId": "CLS-003",
+    "subjectId": "SUB-003",
+    "questionCount": 10,
+    "status": "PUBLISHED",
+    "averageScore": 57
+  },
+  {
+    "id": "ASM-004",
+    "title": "Sensors around us check",
+    "classId": "CLS-004",
+    "subjectId": "SUB-004",
+    "questionCount": 11,
+    "status": "PUBLISHED",
+    "averageScore": 58
+  },
+  {
+    "id": "ASM-005",
+    "title": "LAN vs WAN check",
+    "classId": "CLS-005",
+    "subjectId": "SUB-005",
+    "questionCount": 12,
+    "status": "DRAFT",
+    "averageScore": 59
+  },
+  {
+    "id": "ASM-006",
+    "title": "Fractions quiz check",
+    "classId": "CLS-006",
+    "subjectId": "SUB-006",
+    "questionCount": 8,
+    "status": "PUBLISHED",
+    "averageScore": 60
+  },
+  {
+    "id": "ASM-007",
+    "title": "States of matter check",
+    "classId": "CLS-007",
+    "subjectId": "SUB-007",
+    "questionCount": 9,
+    "status": "PUBLISHED",
+    "averageScore": 61
+  },
+  {
+    "id": "ASM-008",
+    "title": "Typing in WordPad check",
+    "classId": "CLS-008",
+    "subjectId": "SUB-008",
+    "questionCount": 10,
+    "status": "PUBLISHED",
+    "averageScore": 62
+  },
+  {
+    "id": "ASM-009",
+    "title": "Paint shapes check",
+    "classId": "CLS-009",
+    "subjectId": "SUB-009",
+    "questionCount": 11,
+    "status": "DRAFT",
+    "averageScore": 63
+  },
+  {
+    "id": "ASM-010",
+    "title": "If statements check",
+    "classId": "CLS-010",
+    "subjectId": "SUB-010",
+    "questionCount": 12,
+    "status": "PUBLISHED",
+    "averageScore": 64
+  },
+  {
+    "id": "ASM-011",
+    "title": "Forever loop check",
+    "classId": "CLS-011",
+    "subjectId": "SUB-001",
+    "questionCount": 8,
+    "status": "PUBLISHED",
+    "averageScore": 65
+  },
+  {
+    "id": "ASM-012",
+    "title": "Excel SUM check",
+    "classId": "CLS-012",
+    "subjectId": "SUB-002",
+    "questionCount": 9,
+    "status": "PUBLISHED",
+    "averageScore": 66
+  },
+  {
+    "id": "ASM-013",
+    "title": "Heat transfer check",
+    "classId": "CLS-013",
+    "subjectId": "SUB-003",
+    "questionCount": 10,
+    "status": "DRAFT",
+    "averageScore": 67
+  },
+  {
+    "id": "ASM-014",
+    "title": "Sensors around us check",
+    "classId": "CLS-014",
+    "subjectId": "SUB-004",
+    "questionCount": 11,
+    "status": "PUBLISHED",
+    "averageScore": 68
+  },
+  {
+    "id": "ASM-015",
+    "title": "LAN vs WAN check",
+    "classId": "CLS-015",
+    "subjectId": "SUB-005",
+    "questionCount": 12,
+    "status": "PUBLISHED",
+    "averageScore": 69
+  },
+  {
+    "id": "ASM-016",
+    "title": "Fractions quiz check",
+    "classId": "CLS-016",
+    "subjectId": "SUB-006",
+    "questionCount": 8,
+    "status": "PUBLISHED",
+    "averageScore": 70
+  },
+  {
+    "id": "ASM-017",
+    "title": "States of matter check",
+    "classId": "CLS-017",
+    "subjectId": "SUB-007",
+    "questionCount": 9,
+    "status": "DRAFT",
+    "averageScore": 71
+  },
+  {
+    "id": "ASM-018",
+    "title": "Typing in WordPad check",
+    "classId": "CLS-018",
+    "subjectId": "SUB-008",
+    "questionCount": 10,
+    "status": "PUBLISHED",
+    "averageScore": 72
+  },
+  {
+    "id": "ASM-019",
+    "title": "Paint shapes check",
+    "classId": "CLS-019",
+    "subjectId": "SUB-009",
+    "questionCount": 11,
+    "status": "PUBLISHED",
+    "averageScore": 73
+  },
+  {
+    "id": "ASM-020",
+    "title": "If statements check",
+    "classId": "CLS-020",
+    "subjectId": "SUB-010",
+    "questionCount": 12,
+    "status": "PUBLISHED",
+    "averageScore": 74
+  },
+  {
+    "id": "ASM-021",
+    "title": "Forever loop check",
+    "classId": "CLS-021",
+    "subjectId": "SUB-001",
+    "questionCount": 8,
+    "status": "DRAFT",
+    "averageScore": 75
+  },
+  {
+    "id": "ASM-022",
+    "title": "Excel SUM check",
+    "classId": "CLS-022",
+    "subjectId": "SUB-002",
+    "questionCount": 9,
+    "status": "PUBLISHED",
+    "averageScore": 76
+  },
+  {
+    "id": "ASM-023",
+    "title": "Heat transfer check",
+    "classId": "CLS-023",
+    "subjectId": "SUB-003",
+    "questionCount": 10,
+    "status": "PUBLISHED",
+    "averageScore": 77
+  },
+  {
+    "id": "ASM-024",
+    "title": "Sensors around us check",
+    "classId": "CLS-024",
+    "subjectId": "SUB-004",
+    "questionCount": 11,
+    "status": "PUBLISHED",
+    "averageScore": 78
+  },
+  {
+    "id": "ASM-025",
+    "title": "LAN vs WAN check",
+    "classId": "CLS-025",
+    "subjectId": "SUB-005",
+    "questionCount": 12,
+    "status": "DRAFT",
+    "averageScore": 79
+  },
+  {
+    "id": "ASM-026",
+    "title": "Fractions quiz check",
+    "classId": "CLS-026",
+    "subjectId": "SUB-006",
+    "questionCount": 8,
+    "status": "PUBLISHED",
+    "averageScore": 80
+  },
+  {
+    "id": "ASM-027",
+    "title": "States of matter check",
+    "classId": "CLS-027",
+    "subjectId": "SUB-007",
+    "questionCount": 9,
+    "status": "PUBLISHED",
+    "averageScore": 81
+  },
+  {
+    "id": "ASM-028",
+    "title": "Typing in WordPad check",
+    "classId": "CLS-028",
+    "subjectId": "SUB-008",
+    "questionCount": 10,
+    "status": "PUBLISHED",
+    "averageScore": 82
+  },
+  {
+    "id": "ASM-029",
+    "title": "Paint shapes check",
+    "classId": "CLS-029",
+    "subjectId": "SUB-009",
+    "questionCount": 11,
+    "status": "DRAFT",
+    "averageScore": 83
+  },
+  {
+    "id": "ASM-030",
+    "title": "If statements check",
+    "classId": "CLS-030",
+    "subjectId": "SUB-010",
+    "questionCount": 12,
+    "status": "PUBLISHED",
+    "averageScore": 84
+  }
+]

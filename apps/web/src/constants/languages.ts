@@ -5,7 +5,7 @@ export type AppLanguage = (typeof SUPPORTED_LANGUAGES)[number]
 export const LANGUAGE_LABELS: Record<AppLanguage, string> = {
   en: 'English',
   sw: 'Kiswahili',
-  gu: 'Gujarati',
+  gu: 'ગુજરાતી',
   ar: 'العربية',
 }
 

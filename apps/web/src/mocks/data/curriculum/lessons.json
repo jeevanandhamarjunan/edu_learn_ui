@@ -1,0 +1,1762 @@
+[
+  {
+    "id": "LSN-001",
+    "title": "Forever loop 1",
+    "courseId": "CRS-001",
+    "subjectId": "SUB-001",
+    "grade": "Grade 1A",
+    "track": "ICT",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "PUBLISHED",
+    "languages": [
+      "EN",
+      "SW",
+      "GU",
+      "AR"
+    ],
+    "version": 1,
+    "createdAt": "2026-11-01T09:00:00Z",
+    "updatedAt": "2026-12-01T11:00:00Z"
+  },
+  {
+    "id": "LSN-002",
+    "title": "Excel SUM 1",
+    "courseId": "CRS-002",
+    "subjectId": "SUB-002",
+    "grade": "Grade 2A",
+    "track": "ICT",
+    "authorId": "USR-CA002",
+    "reviewerId": "USR-006",
+    "status": "PENDING_REVIEW",
+    "languages": [
+      "EN"
+    ],
+    "version": 2,
+    "createdAt": "2026-11-02T09:00:00Z",
+    "updatedAt": "2026-12-02T11:00:00Z"
+  },
+  {
+    "id": "LSN-003",
+    "title": "Heat transfer 1",
+    "courseId": "CRS-003",
+    "subjectId": "SUB-003",
+    "grade": "Grade 3B",
+    "track": "Coding",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "DRAFT",
+    "languages": [
+      "EN"
+    ],
+    "version": 3,
+    "createdAt": "2026-11-03T09:00:00Z",
+    "updatedAt": "2026-12-03T11:00:00Z"
+  },
+  {
+    "id": "LSN-004",
+    "title": "Sensors around us 1",
+    "courseId": "CRS-004",
+    "subjectId": "SUB-004",
+    "grade": "Grade 4B",
+    "track": "Science",
+    "authorId": "USR-CA004",
+    "reviewerId": "USR-006",
+    "status": "REJECTED",
+    "languages": [
+      "EN"
+    ],
+    "version": 1,
+    "createdAt": "2026-11-04T09:00:00Z",
+    "updatedAt": "2026-12-04T11:00:00Z"
+  },
+  {
+    "id": "LSN-005",
+    "title": "LAN vs WAN 1",
+    "courseId": "CRS-005",
+    "subjectId": "SUB-005",
+    "grade": "Grade 5A",
+    "track": "Maths",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "APPROVED",
+    "languages": [
+      "EN"
+    ],
+    "version": 2,
+    "createdAt": "2026-11-05T09:00:00Z",
+    "updatedAt": "2026-12-05T11:00:00Z"
+  },
+  {
+    "id": "LSN-006",
+    "title": "Fractions quiz 1",
+    "courseId": "CRS-006",
+    "subjectId": "SUB-006",
+    "grade": "Grade 6A",
+    "track": "Language",
+    "authorId": "USR-CA001",
+    "reviewerId": "USR-006",
+    "status": "PUBLISHED",
+    "languages": [
+      "EN",
+      "SW",
+      "GU",
+      "AR"
+    ],
+    "version": 3,
+    "createdAt": "2026-11-06T09:00:00Z",
+    "updatedAt": "2026-12-06T11:00:00Z"
+  },
+  {
+    "id": "LSN-007",
+    "title": "States of matter 1",
+    "courseId": "CRS-007",
+    "subjectId": "SUB-007",
+    "grade": "Form I",
+    "track": "Language",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "PENDING_REVIEW",
+    "languages": [
+      "EN"
+    ],
+    "version": 1,
+    "createdAt": "2026-11-07T09:00:00Z",
+    "updatedAt": "2026-12-07T11:00:00Z"
+  },
+  {
+    "id": "LSN-008",
+    "title": "Typing in WordPad 1",
+    "courseId": "CRS-008",
+    "subjectId": "SUB-008",
+    "grade": "Form II",
+    "track": "AI",
+    "authorId": "USR-CA003",
+    "reviewerId": "USR-006",
+    "status": "DRAFT",
+    "languages": [
+      "EN"
+    ],
+    "version": 2,
+    "createdAt": "2026-11-08T09:00:00Z",
+    "updatedAt": "2026-12-08T11:00:00Z"
+  },
+  {
+    "id": "LSN-009",
+    "title": "Paint shapes 1",
+    "courseId": "CRS-009",
+    "subjectId": "SUB-009",
+    "grade": "Grade 1A",
+    "track": "ICT",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "REJECTED",
+    "languages": [
+      "EN"
+    ],
+    "version": 3,
+    "createdAt": "2026-11-09T09:00:00Z",
+    "updatedAt": "2026-12-09T11:00:00Z"
+  },
+  {
+    "id": "LSN-010",
+    "title": "If statements 1",
+    "courseId": "CRS-010",
+    "subjectId": "SUB-010",
+    "grade": "Grade 2A",
+    "track": "Lab",
+    "authorId": "USR-CA005",
+    "reviewerId": "USR-006",
+    "status": "APPROVED",
+    "languages": [
+      "EN"
+    ],
+    "version": 1,
+    "createdAt": "2026-11-10T09:00:00Z",
+    "updatedAt": "2026-12-10T11:00:00Z"
+  },
+  {
+    "id": "LSN-011",
+    "title": "Forever loop 2",
+    "courseId": "CRS-011",
+    "subjectId": "SUB-001",
+    "grade": "Grade 3B",
+    "track": "ICT",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "PUBLISHED",
+    "languages": [
+      "EN",
+      "SW",
+      "GU",
+      "AR"
+    ],
+    "version": 2,
+    "createdAt": "2026-11-11T09:00:00Z",
+    "updatedAt": "2026-12-11T11:00:00Z"
+  },
+  {
+    "id": "LSN-012",
+    "title": "Excel SUM 2",
+    "courseId": "CRS-012",
+    "subjectId": "SUB-002",
+    "grade": "Grade 4B",
+    "track": "ICT",
+    "authorId": "USR-CA002",
+    "reviewerId": "USR-006",
+    "status": "PENDING_REVIEW",
+    "languages": [
+      "EN"
+    ],
+    "version": 3,
+    "createdAt": "2026-11-12T09:00:00Z",
+    "updatedAt": "2026-12-12T11:00:00Z"
+  },
+  {
+    "id": "LSN-013",
+    "title": "Heat transfer 2",
+    "courseId": "CRS-013",
+    "subjectId": "SUB-003",
+    "grade": "Grade 5A",
+    "track": "Coding",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "DRAFT",
+    "languages": [
+      "EN"
+    ],
+    "version": 1,
+    "createdAt": "2026-11-13T09:00:00Z",
+    "updatedAt": "2026-12-13T11:00:00Z"
+  },
+  {
+    "id": "LSN-014",
+    "title": "Sensors around us 2",
+    "courseId": "CRS-014",
+    "subjectId": "SUB-004",
+    "grade": "Grade 6A",
+    "track": "Science",
+    "authorId": "USR-CA004",
+    "reviewerId": "USR-006",
+    "status": "REJECTED",
+    "languages": [
+      "EN"
+    ],
+    "version": 2,
+    "createdAt": "2026-11-14T09:00:00Z",
+    "updatedAt": "2026-12-14T11:00:00Z"
+  },
+  {
+    "id": "LSN-015",
+    "title": "LAN vs WAN 2",
+    "courseId": "CRS-015",
+    "subjectId": "SUB-005",
+    "grade": "Form I",
+    "track": "Maths",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "APPROVED",
+    "languages": [
+      "EN"
+    ],
+    "version": 3,
+    "createdAt": "2026-11-15T09:00:00Z",
+    "updatedAt": "2026-12-15T11:00:00Z"
+  },
+  {
+    "id": "LSN-016",
+    "title": "Fractions quiz 2",
+    "courseId": "CRS-016",
+    "subjectId": "SUB-006",
+    "grade": "Form II",
+    "track": "Language",
+    "authorId": "USR-CA001",
+    "reviewerId": "USR-006",
+    "status": "PUBLISHED",
+    "languages": [
+      "EN",
+      "SW",
+      "GU",
+      "AR"
+    ],
+    "version": 1,
+    "createdAt": "2026-11-16T09:00:00Z",
+    "updatedAt": "2026-12-16T11:00:00Z"
+  },
+  {
+    "id": "LSN-017",
+    "title": "States of matter 2",
+    "courseId": "CRS-017",
+    "subjectId": "SUB-007",
+    "grade": "Grade 1A",
+    "track": "Language",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "PENDING_REVIEW",
+    "languages": [
+      "EN"
+    ],
+    "version": 2,
+    "createdAt": "2026-11-17T09:00:00Z",
+    "updatedAt": "2026-12-17T11:00:00Z"
+  },
+  {
+    "id": "LSN-018",
+    "title": "Typing in WordPad 2",
+    "courseId": "CRS-018",
+    "subjectId": "SUB-008",
+    "grade": "Grade 2A",
+    "track": "AI",
+    "authorId": "USR-CA003",
+    "reviewerId": "USR-006",
+    "status": "DRAFT",
+    "languages": [
+      "EN"
+    ],
+    "version": 3,
+    "createdAt": "2026-11-18T09:00:00Z",
+    "updatedAt": "2026-12-18T11:00:00Z"
+  },
+  {
+    "id": "LSN-019",
+    "title": "Paint shapes 2",
+    "courseId": "CRS-019",
+    "subjectId": "SUB-009",
+    "grade": "Grade 3B",
+    "track": "ICT",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "REJECTED",
+    "languages": [
+      "EN"
+    ],
+    "version": 1,
+    "createdAt": "2026-11-19T09:00:00Z",
+    "updatedAt": "2026-12-19T11:00:00Z"
+  },
+  {
+    "id": "LSN-020",
+    "title": "If statements 2",
+    "courseId": "CRS-020",
+    "subjectId": "SUB-010",
+    "grade": "Grade 4B",
+    "track": "Lab",
+    "authorId": "USR-CA005",
+    "reviewerId": "USR-006",
+    "status": "APPROVED",
+    "languages": [
+      "EN"
+    ],
+    "version": 2,
+    "createdAt": "2026-11-20T09:00:00Z",
+    "updatedAt": "2026-12-20T11:00:00Z"
+  },
+  {
+    "id": "LSN-021",
+    "title": "Forever loop 3",
+    "courseId": "CRS-001",
+    "subjectId": "SUB-001",
+    "grade": "Grade 1A",
+    "track": "ICT",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "PUBLISHED",
+    "languages": [
+      "EN",
+      "SW",
+      "GU",
+      "AR"
+    ],
+    "version": 3,
+    "createdAt": "2026-11-21T09:00:00Z",
+    "updatedAt": "2026-12-01T11:00:00Z"
+  },
+  {
+    "id": "LSN-022",
+    "title": "Excel SUM 3",
+    "courseId": "CRS-002",
+    "subjectId": "SUB-002",
+    "grade": "Grade 2A",
+    "track": "ICT",
+    "authorId": "USR-CA002",
+    "reviewerId": "USR-006",
+    "status": "PENDING_REVIEW",
+    "languages": [
+      "EN"
+    ],
+    "version": 1,
+    "createdAt": "2026-11-22T09:00:00Z",
+    "updatedAt": "2026-12-02T11:00:00Z"
+  },
+  {
+    "id": "LSN-023",
+    "title": "Heat transfer 3",
+    "courseId": "CRS-003",
+    "subjectId": "SUB-003",
+    "grade": "Grade 3B",
+    "track": "Coding",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "DRAFT",
+    "languages": [
+      "EN"
+    ],
+    "version": 2,
+    "createdAt": "2026-11-23T09:00:00Z",
+    "updatedAt": "2026-12-03T11:00:00Z"
+  },
+  {
+    "id": "LSN-024",
+    "title": "Sensors around us 3",
+    "courseId": "CRS-004",
+    "subjectId": "SUB-004",
+    "grade": "Grade 4B",
+    "track": "Science",
+    "authorId": "USR-CA004",
+    "reviewerId": "USR-006",
+    "status": "REJECTED",
+    "languages": [
+      "EN"
+    ],
+    "version": 3,
+    "createdAt": "2026-11-24T09:00:00Z",
+    "updatedAt": "2026-12-04T11:00:00Z"
+  },
+  {
+    "id": "LSN-025",
+    "title": "LAN vs WAN 3",
+    "courseId": "CRS-005",
+    "subjectId": "SUB-005",
+    "grade": "Grade 5A",
+    "track": "Maths",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "APPROVED",
+    "languages": [
+      "EN"
+    ],
+    "version": 1,
+    "createdAt": "2026-11-25T09:00:00Z",
+    "updatedAt": "2026-12-05T11:00:00Z"
+  },
+  {
+    "id": "LSN-026",
+    "title": "Fractions quiz 3",
+    "courseId": "CRS-006",
+    "subjectId": "SUB-006",
+    "grade": "Grade 6A",
+    "track": "Language",
+    "authorId": "USR-CA001",
+    "reviewerId": "USR-006",
+    "status": "PUBLISHED",
+    "languages": [
+      "EN",
+      "SW",
+      "GU",
+      "AR"
+    ],
+    "version": 2,
+    "createdAt": "2026-11-26T09:00:00Z",
+    "updatedAt": "2026-12-06T11:00:00Z"
+  },
+  {
+    "id": "LSN-027",
+    "title": "States of matter 3",
+    "courseId": "CRS-007",
+    "subjectId": "SUB-007",
+    "grade": "Form I",
+    "track": "Language",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "PENDING_REVIEW",
+    "languages": [
+      "EN"
+    ],
+    "version": 3,
+    "createdAt": "2026-11-27T09:00:00Z",
+    "updatedAt": "2026-12-07T11:00:00Z"
+  },
+  {
+    "id": "LSN-028",
+    "title": "Typing in WordPad 3",
+    "courseId": "CRS-008",
+    "subjectId": "SUB-008",
+    "grade": "Form II",
+    "track": "AI",
+    "authorId": "USR-CA003",
+    "reviewerId": "USR-006",
+    "status": "DRAFT",
+    "languages": [
+      "EN"
+    ],
+    "version": 1,
+    "createdAt": "2026-11-01T09:00:00Z",
+    "updatedAt": "2026-12-08T11:00:00Z"
+  },
+  {
+    "id": "LSN-029",
+    "title": "Paint shapes 3",
+    "courseId": "CRS-009",
+    "subjectId": "SUB-009",
+    "grade": "Grade 1A",
+    "track": "ICT",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "REJECTED",
+    "languages": [
+      "EN"
+    ],
+    "version": 2,
+    "createdAt": "2026-11-02T09:00:00Z",
+    "updatedAt": "2026-12-09T11:00:00Z"
+  },
+  {
+    "id": "LSN-030",
+    "title": "If statements 3",
+    "courseId": "CRS-010",
+    "subjectId": "SUB-010",
+    "grade": "Grade 2A",
+    "track": "Lab",
+    "authorId": "USR-CA005",
+    "reviewerId": "USR-006",
+    "status": "APPROVED",
+    "languages": [
+      "EN"
+    ],
+    "version": 3,
+    "createdAt": "2026-11-03T09:00:00Z",
+    "updatedAt": "2026-12-10T11:00:00Z"
+  },
+  {
+    "id": "LSN-031",
+    "title": "Forever loop 4",
+    "courseId": "CRS-011",
+    "subjectId": "SUB-001",
+    "grade": "Grade 3B",
+    "track": "ICT",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "PUBLISHED",
+    "languages": [
+      "EN",
+      "SW",
+      "GU",
+      "AR"
+    ],
+    "version": 1,
+    "createdAt": "2026-11-04T09:00:00Z",
+    "updatedAt": "2026-12-11T11:00:00Z"
+  },
+  {
+    "id": "LSN-032",
+    "title": "Excel SUM 4",
+    "courseId": "CRS-012",
+    "subjectId": "SUB-002",
+    "grade": "Grade 4B",
+    "track": "ICT",
+    "authorId": "USR-CA002",
+    "reviewerId": "USR-006",
+    "status": "PENDING_REVIEW",
+    "languages": [
+      "EN"
+    ],
+    "version": 2,
+    "createdAt": "2026-11-05T09:00:00Z",
+    "updatedAt": "2026-12-12T11:00:00Z"
+  },
+  {
+    "id": "LSN-033",
+    "title": "Heat transfer 4",
+    "courseId": "CRS-013",
+    "subjectId": "SUB-003",
+    "grade": "Grade 5A",
+    "track": "Coding",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "DRAFT",
+    "languages": [
+      "EN"
+    ],
+    "version": 3,
+    "createdAt": "2026-11-06T09:00:00Z",
+    "updatedAt": "2026-12-13T11:00:00Z"
+  },
+  {
+    "id": "LSN-034",
+    "title": "Sensors around us 4",
+    "courseId": "CRS-014",
+    "subjectId": "SUB-004",
+    "grade": "Grade 6A",
+    "track": "Science",
+    "authorId": "USR-CA004",
+    "reviewerId": "USR-006",
+    "status": "REJECTED",
+    "languages": [
+      "EN"
+    ],
+    "version": 1,
+    "createdAt": "2026-11-07T09:00:00Z",
+    "updatedAt": "2026-12-14T11:00:00Z"
+  },
+  {
+    "id": "LSN-035",
+    "title": "LAN vs WAN 4",
+    "courseId": "CRS-015",
+    "subjectId": "SUB-005",
+    "grade": "Form I",
+    "track": "Maths",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "APPROVED",
+    "languages": [
+      "EN"
+    ],
+    "version": 2,
+    "createdAt": "2026-11-08T09:00:00Z",
+    "updatedAt": "2026-12-15T11:00:00Z"
+  },
+  {
+    "id": "LSN-036",
+    "title": "Fractions quiz 4",
+    "courseId": "CRS-016",
+    "subjectId": "SUB-006",
+    "grade": "Form II",
+    "track": "Language",
+    "authorId": "USR-CA001",
+    "reviewerId": "USR-006",
+    "status": "PUBLISHED",
+    "languages": [
+      "EN",
+      "SW",
+      "GU",
+      "AR"
+    ],
+    "version": 3,
+    "createdAt": "2026-11-09T09:00:00Z",
+    "updatedAt": "2026-12-16T11:00:00Z"
+  },
+  {
+    "id": "LSN-037",
+    "title": "States of matter 4",
+    "courseId": "CRS-017",
+    "subjectId": "SUB-007",
+    "grade": "Grade 1A",
+    "track": "Language",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "PENDING_REVIEW",
+    "languages": [
+      "EN"
+    ],
+    "version": 1,
+    "createdAt": "2026-11-10T09:00:00Z",
+    "updatedAt": "2026-12-17T11:00:00Z"
+  },
+  {
+    "id": "LSN-038",
+    "title": "Typing in WordPad 4",
+    "courseId": "CRS-018",
+    "subjectId": "SUB-008",
+    "grade": "Grade 2A",
+    "track": "AI",
+    "authorId": "USR-CA003",
+    "reviewerId": "USR-006",
+    "status": "DRAFT",
+    "languages": [
+      "EN"
+    ],
+    "version": 2,
+    "createdAt": "2026-11-11T09:00:00Z",
+    "updatedAt": "2026-12-18T11:00:00Z"
+  },
+  {
+    "id": "LSN-039",
+    "title": "Paint shapes 4",
+    "courseId": "CRS-019",
+    "subjectId": "SUB-009",
+    "grade": "Grade 3B",
+    "track": "ICT",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "REJECTED",
+    "languages": [
+      "EN"
+    ],
+    "version": 3,
+    "createdAt": "2026-11-12T09:00:00Z",
+    "updatedAt": "2026-12-19T11:00:00Z"
+  },
+  {
+    "id": "LSN-040",
+    "title": "If statements 4",
+    "courseId": "CRS-020",
+    "subjectId": "SUB-010",
+    "grade": "Grade 4B",
+    "track": "Lab",
+    "authorId": "USR-CA005",
+    "reviewerId": "USR-006",
+    "status": "APPROVED",
+    "languages": [
+      "EN"
+    ],
+    "version": 1,
+    "createdAt": "2026-11-13T09:00:00Z",
+    "updatedAt": "2026-12-20T11:00:00Z"
+  },
+  {
+    "id": "LSN-041",
+    "title": "Forever loop 5",
+    "courseId": "CRS-001",
+    "subjectId": "SUB-001",
+    "grade": "Grade 1A",
+    "track": "ICT",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "PUBLISHED",
+    "languages": [
+      "EN",
+      "SW",
+      "GU",
+      "AR"
+    ],
+    "version": 2,
+    "createdAt": "2026-11-14T09:00:00Z",
+    "updatedAt": "2026-12-01T11:00:00Z"
+  },
+  {
+    "id": "LSN-042",
+    "title": "Excel SUM 5",
+    "courseId": "CRS-002",
+    "subjectId": "SUB-002",
+    "grade": "Grade 2A",
+    "track": "ICT",
+    "authorId": "USR-CA002",
+    "reviewerId": "USR-006",
+    "status": "PENDING_REVIEW",
+    "languages": [
+      "EN"
+    ],
+    "version": 3,
+    "createdAt": "2026-11-15T09:00:00Z",
+    "updatedAt": "2026-12-02T11:00:00Z"
+  },
+  {
+    "id": "LSN-043",
+    "title": "Heat transfer 5",
+    "courseId": "CRS-003",
+    "subjectId": "SUB-003",
+    "grade": "Grade 3B",
+    "track": "Coding",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "DRAFT",
+    "languages": [
+      "EN"
+    ],
+    "version": 1,
+    "createdAt": "2026-11-16T09:00:00Z",
+    "updatedAt": "2026-12-03T11:00:00Z"
+  },
+  {
+    "id": "LSN-044",
+    "title": "Sensors around us 5",
+    "courseId": "CRS-004",
+    "subjectId": "SUB-004",
+    "grade": "Grade 4B",
+    "track": "Science",
+    "authorId": "USR-CA004",
+    "reviewerId": "USR-006",
+    "status": "REJECTED",
+    "languages": [
+      "EN"
+    ],
+    "version": 2,
+    "createdAt": "2026-11-17T09:00:00Z",
+    "updatedAt": "2026-12-04T11:00:00Z"
+  },
+  {
+    "id": "LSN-045",
+    "title": "LAN vs WAN 5",
+    "courseId": "CRS-005",
+    "subjectId": "SUB-005",
+    "grade": "Grade 5A",
+    "track": "Maths",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "APPROVED",
+    "languages": [
+      "EN"
+    ],
+    "version": 3,
+    "createdAt": "2026-11-18T09:00:00Z",
+    "updatedAt": "2026-12-05T11:00:00Z"
+  },
+  {
+    "id": "LSN-046",
+    "title": "Fractions quiz 5",
+    "courseId": "CRS-006",
+    "subjectId": "SUB-006",
+    "grade": "Grade 6A",
+    "track": "Language",
+    "authorId": "USR-CA001",
+    "reviewerId": "USR-006",
+    "status": "PUBLISHED",
+    "languages": [
+      "EN",
+      "SW",
+      "GU",
+      "AR"
+    ],
+    "version": 1,
+    "createdAt": "2026-11-19T09:00:00Z",
+    "updatedAt": "2026-12-06T11:00:00Z"
+  },
+  {
+    "id": "LSN-047",
+    "title": "States of matter 5",
+    "courseId": "CRS-007",
+    "subjectId": "SUB-007",
+    "grade": "Form I",
+    "track": "Language",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "PENDING_REVIEW",
+    "languages": [
+      "EN"
+    ],
+    "version": 2,
+    "createdAt": "2026-11-20T09:00:00Z",
+    "updatedAt": "2026-12-07T11:00:00Z"
+  },
+  {
+    "id": "LSN-048",
+    "title": "Typing in WordPad 5",
+    "courseId": "CRS-008",
+    "subjectId": "SUB-008",
+    "grade": "Form II",
+    "track": "AI",
+    "authorId": "USR-CA003",
+    "reviewerId": "USR-006",
+    "status": "DRAFT",
+    "languages": [
+      "EN"
+    ],
+    "version": 3,
+    "createdAt": "2026-11-21T09:00:00Z",
+    "updatedAt": "2026-12-08T11:00:00Z"
+  },
+  {
+    "id": "LSN-049",
+    "title": "Paint shapes 5",
+    "courseId": "CRS-009",
+    "subjectId": "SUB-009",
+    "grade": "Grade 1A",
+    "track": "ICT",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "REJECTED",
+    "languages": [
+      "EN"
+    ],
+    "version": 1,
+    "createdAt": "2026-11-22T09:00:00Z",
+    "updatedAt": "2026-12-09T11:00:00Z"
+  },
+  {
+    "id": "LSN-050",
+    "title": "If statements 5",
+    "courseId": "CRS-010",
+    "subjectId": "SUB-010",
+    "grade": "Grade 2A",
+    "track": "Lab",
+    "authorId": "USR-CA005",
+    "reviewerId": "USR-006",
+    "status": "APPROVED",
+    "languages": [
+      "EN"
+    ],
+    "version": 2,
+    "createdAt": "2026-11-23T09:00:00Z",
+    "updatedAt": "2026-12-10T11:00:00Z"
+  },
+  {
+    "id": "LSN-051",
+    "title": "Forever loop 6",
+    "courseId": "CRS-011",
+    "subjectId": "SUB-001",
+    "grade": "Grade 3B",
+    "track": "ICT",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "PUBLISHED",
+    "languages": [
+      "EN",
+      "SW",
+      "GU",
+      "AR"
+    ],
+    "version": 3,
+    "createdAt": "2026-11-24T09:00:00Z",
+    "updatedAt": "2026-12-11T11:00:00Z"
+  },
+  {
+    "id": "LSN-052",
+    "title": "Excel SUM 6",
+    "courseId": "CRS-012",
+    "subjectId": "SUB-002",
+    "grade": "Grade 4B",
+    "track": "ICT",
+    "authorId": "USR-CA002",
+    "reviewerId": "USR-006",
+    "status": "PENDING_REVIEW",
+    "languages": [
+      "EN"
+    ],
+    "version": 1,
+    "createdAt": "2026-11-25T09:00:00Z",
+    "updatedAt": "2026-12-12T11:00:00Z"
+  },
+  {
+    "id": "LSN-053",
+    "title": "Heat transfer 6",
+    "courseId": "CRS-013",
+    "subjectId": "SUB-003",
+    "grade": "Grade 5A",
+    "track": "Coding",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "DRAFT",
+    "languages": [
+      "EN"
+    ],
+    "version": 2,
+    "createdAt": "2026-11-26T09:00:00Z",
+    "updatedAt": "2026-12-13T11:00:00Z"
+  },
+  {
+    "id": "LSN-054",
+    "title": "Sensors around us 6",
+    "courseId": "CRS-014",
+    "subjectId": "SUB-004",
+    "grade": "Grade 6A",
+    "track": "Science",
+    "authorId": "USR-CA004",
+    "reviewerId": "USR-006",
+    "status": "REJECTED",
+    "languages": [
+      "EN"
+    ],
+    "version": 3,
+    "createdAt": "2026-11-27T09:00:00Z",
+    "updatedAt": "2026-12-14T11:00:00Z"
+  },
+  {
+    "id": "LSN-055",
+    "title": "LAN vs WAN 6",
+    "courseId": "CRS-015",
+    "subjectId": "SUB-005",
+    "grade": "Form I",
+    "track": "Maths",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "APPROVED",
+    "languages": [
+      "EN"
+    ],
+    "version": 1,
+    "createdAt": "2026-11-01T09:00:00Z",
+    "updatedAt": "2026-12-15T11:00:00Z"
+  },
+  {
+    "id": "LSN-056",
+    "title": "Fractions quiz 6",
+    "courseId": "CRS-016",
+    "subjectId": "SUB-006",
+    "grade": "Form II",
+    "track": "Language",
+    "authorId": "USR-CA001",
+    "reviewerId": "USR-006",
+    "status": "PUBLISHED",
+    "languages": [
+      "EN",
+      "SW",
+      "GU",
+      "AR"
+    ],
+    "version": 2,
+    "createdAt": "2026-11-02T09:00:00Z",
+    "updatedAt": "2026-12-16T11:00:00Z"
+  },
+  {
+    "id": "LSN-057",
+    "title": "States of matter 6",
+    "courseId": "CRS-017",
+    "subjectId": "SUB-007",
+    "grade": "Grade 1A",
+    "track": "Language",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "PENDING_REVIEW",
+    "languages": [
+      "EN"
+    ],
+    "version": 3,
+    "createdAt": "2026-11-03T09:00:00Z",
+    "updatedAt": "2026-12-17T11:00:00Z"
+  },
+  {
+    "id": "LSN-058",
+    "title": "Typing in WordPad 6",
+    "courseId": "CRS-018",
+    "subjectId": "SUB-008",
+    "grade": "Grade 2A",
+    "track": "AI",
+    "authorId": "USR-CA003",
+    "reviewerId": "USR-006",
+    "status": "DRAFT",
+    "languages": [
+      "EN"
+    ],
+    "version": 1,
+    "createdAt": "2026-11-04T09:00:00Z",
+    "updatedAt": "2026-12-18T11:00:00Z"
+  },
+  {
+    "id": "LSN-059",
+    "title": "Paint shapes 6",
+    "courseId": "CRS-019",
+    "subjectId": "SUB-009",
+    "grade": "Grade 3B",
+    "track": "ICT",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "REJECTED",
+    "languages": [
+      "EN"
+    ],
+    "version": 2,
+    "createdAt": "2026-11-05T09:00:00Z",
+    "updatedAt": "2026-12-19T11:00:00Z"
+  },
+  {
+    "id": "LSN-060",
+    "title": "If statements 6",
+    "courseId": "CRS-020",
+    "subjectId": "SUB-010",
+    "grade": "Grade 4B",
+    "track": "Lab",
+    "authorId": "USR-CA005",
+    "reviewerId": "USR-006",
+    "status": "APPROVED",
+    "languages": [
+      "EN"
+    ],
+    "version": 3,
+    "createdAt": "2026-11-06T09:00:00Z",
+    "updatedAt": "2026-12-20T11:00:00Z"
+  },
+  {
+    "id": "LSN-061",
+    "title": "Forever loop 7",
+    "courseId": "CRS-001",
+    "subjectId": "SUB-001",
+    "grade": "Grade 1A",
+    "track": "ICT",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "PUBLISHED",
+    "languages": [
+      "EN",
+      "SW",
+      "GU",
+      "AR"
+    ],
+    "version": 1,
+    "createdAt": "2026-11-07T09:00:00Z",
+    "updatedAt": "2026-12-01T11:00:00Z"
+  },
+  {
+    "id": "LSN-062",
+    "title": "Excel SUM 7",
+    "courseId": "CRS-002",
+    "subjectId": "SUB-002",
+    "grade": "Grade 2A",
+    "track": "ICT",
+    "authorId": "USR-CA002",
+    "reviewerId": "USR-006",
+    "status": "PENDING_REVIEW",
+    "languages": [
+      "EN"
+    ],
+    "version": 2,
+    "createdAt": "2026-11-08T09:00:00Z",
+    "updatedAt": "2026-12-02T11:00:00Z"
+  },
+  {
+    "id": "LSN-063",
+    "title": "Heat transfer 7",
+    "courseId": "CRS-003",
+    "subjectId": "SUB-003",
+    "grade": "Grade 3B",
+    "track": "Coding",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "DRAFT",
+    "languages": [
+      "EN"
+    ],
+    "version": 3,
+    "createdAt": "2026-11-09T09:00:00Z",
+    "updatedAt": "2026-12-03T11:00:00Z"
+  },
+  {
+    "id": "LSN-064",
+    "title": "Sensors around us 7",
+    "courseId": "CRS-004",
+    "subjectId": "SUB-004",
+    "grade": "Grade 4B",
+    "track": "Science",
+    "authorId": "USR-CA004",
+    "reviewerId": "USR-006",
+    "status": "REJECTED",
+    "languages": [
+      "EN"
+    ],
+    "version": 1,
+    "createdAt": "2026-11-10T09:00:00Z",
+    "updatedAt": "2026-12-04T11:00:00Z"
+  },
+  {
+    "id": "LSN-065",
+    "title": "LAN vs WAN 7",
+    "courseId": "CRS-005",
+    "subjectId": "SUB-005",
+    "grade": "Grade 5A",
+    "track": "Maths",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "APPROVED",
+    "languages": [
+      "EN"
+    ],
+    "version": 2,
+    "createdAt": "2026-11-11T09:00:00Z",
+    "updatedAt": "2026-12-05T11:00:00Z"
+  },
+  {
+    "id": "LSN-066",
+    "title": "Fractions quiz 7",
+    "courseId": "CRS-006",
+    "subjectId": "SUB-006",
+    "grade": "Grade 6A",
+    "track": "Language",
+    "authorId": "USR-CA001",
+    "reviewerId": "USR-006",
+    "status": "PUBLISHED",
+    "languages": [
+      "EN",
+      "SW",
+      "GU",
+      "AR"
+    ],
+    "version": 3,
+    "createdAt": "2026-11-12T09:00:00Z",
+    "updatedAt": "2026-12-06T11:00:00Z"
+  },
+  {
+    "id": "LSN-067",
+    "title": "States of matter 7",
+    "courseId": "CRS-007",
+    "subjectId": "SUB-007",
+    "grade": "Form I",
+    "track": "Language",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "PENDING_REVIEW",
+    "languages": [
+      "EN"
+    ],
+    "version": 1,
+    "createdAt": "2026-11-13T09:00:00Z",
+    "updatedAt": "2026-12-07T11:00:00Z"
+  },
+  {
+    "id": "LSN-068",
+    "title": "Typing in WordPad 7",
+    "courseId": "CRS-008",
+    "subjectId": "SUB-008",
+    "grade": "Form II",
+    "track": "AI",
+    "authorId": "USR-CA003",
+    "reviewerId": "USR-006",
+    "status": "DRAFT",
+    "languages": [
+      "EN"
+    ],
+    "version": 2,
+    "createdAt": "2026-11-14T09:00:00Z",
+    "updatedAt": "2026-12-08T11:00:00Z"
+  },
+  {
+    "id": "LSN-069",
+    "title": "Paint shapes 7",
+    "courseId": "CRS-009",
+    "subjectId": "SUB-009",
+    "grade": "Grade 1A",
+    "track": "ICT",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "REJECTED",
+    "languages": [
+      "EN"
+    ],
+    "version": 3,
+    "createdAt": "2026-11-15T09:00:00Z",
+    "updatedAt": "2026-12-09T11:00:00Z"
+  },
+  {
+    "id": "LSN-070",
+    "title": "If statements 7",
+    "courseId": "CRS-010",
+    "subjectId": "SUB-010",
+    "grade": "Grade 2A",
+    "track": "Lab",
+    "authorId": "USR-CA005",
+    "reviewerId": "USR-006",
+    "status": "APPROVED",
+    "languages": [
+      "EN"
+    ],
+    "version": 1,
+    "createdAt": "2026-11-16T09:00:00Z",
+    "updatedAt": "2026-12-10T11:00:00Z"
+  },
+  {
+    "id": "LSN-071",
+    "title": "Forever loop 8",
+    "courseId": "CRS-011",
+    "subjectId": "SUB-001",
+    "grade": "Grade 3B",
+    "track": "ICT",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "PUBLISHED",
+    "languages": [
+      "EN",
+      "SW",
+      "GU",
+      "AR"
+    ],
+    "version": 2,
+    "createdAt": "2026-11-17T09:00:00Z",
+    "updatedAt": "2026-12-11T11:00:00Z"
+  },
+  {
+    "id": "LSN-072",
+    "title": "Excel SUM 8",
+    "courseId": "CRS-012",
+    "subjectId": "SUB-002",
+    "grade": "Grade 4B",
+    "track": "ICT",
+    "authorId": "USR-CA002",
+    "reviewerId": "USR-006",
+    "status": "PENDING_REVIEW",
+    "languages": [
+      "EN"
+    ],
+    "version": 3,
+    "createdAt": "2026-11-18T09:00:00Z",
+    "updatedAt": "2026-12-12T11:00:00Z"
+  },
+  {
+    "id": "LSN-073",
+    "title": "Heat transfer 8",
+    "courseId": "CRS-013",
+    "subjectId": "SUB-003",
+    "grade": "Grade 5A",
+    "track": "Coding",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "DRAFT",
+    "languages": [
+      "EN"
+    ],
+    "version": 1,
+    "createdAt": "2026-11-19T09:00:00Z",
+    "updatedAt": "2026-12-13T11:00:00Z"
+  },
+  {
+    "id": "LSN-074",
+    "title": "Sensors around us 8",
+    "courseId": "CRS-014",
+    "subjectId": "SUB-004",
+    "grade": "Grade 6A",
+    "track": "Science",
+    "authorId": "USR-CA004",
+    "reviewerId": "USR-006",
+    "status": "REJECTED",
+    "languages": [
+      "EN"
+    ],
+    "version": 2,
+    "createdAt": "2026-11-20T09:00:00Z",
+    "updatedAt": "2026-12-14T11:00:00Z"
+  },
+  {
+    "id": "LSN-075",
+    "title": "LAN vs WAN 8",
+    "courseId": "CRS-015",
+    "subjectId": "SUB-005",
+    "grade": "Form I",
+    "track": "Maths",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "APPROVED",
+    "languages": [
+      "EN"
+    ],
+    "version": 3,
+    "createdAt": "2026-11-21T09:00:00Z",
+    "updatedAt": "2026-12-15T11:00:00Z"
+  },
+  {
+    "id": "LSN-076",
+    "title": "Fractions quiz 8",
+    "courseId": "CRS-016",
+    "subjectId": "SUB-006",
+    "grade": "Form II",
+    "track": "Language",
+    "authorId": "USR-CA001",
+    "reviewerId": "USR-006",
+    "status": "PUBLISHED",
+    "languages": [
+      "EN",
+      "SW",
+      "GU",
+      "AR"
+    ],
+    "version": 1,
+    "createdAt": "2026-11-22T09:00:00Z",
+    "updatedAt": "2026-12-16T11:00:00Z"
+  },
+  {
+    "id": "LSN-077",
+    "title": "States of matter 8",
+    "courseId": "CRS-017",
+    "subjectId": "SUB-007",
+    "grade": "Grade 1A",
+    "track": "Language",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "PENDING_REVIEW",
+    "languages": [
+      "EN"
+    ],
+    "version": 2,
+    "createdAt": "2026-11-23T09:00:00Z",
+    "updatedAt": "2026-12-17T11:00:00Z"
+  },
+  {
+    "id": "LSN-078",
+    "title": "Typing in WordPad 8",
+    "courseId": "CRS-018",
+    "subjectId": "SUB-008",
+    "grade": "Grade 2A",
+    "track": "AI",
+    "authorId": "USR-CA003",
+    "reviewerId": "USR-006",
+    "status": "DRAFT",
+    "languages": [
+      "EN"
+    ],
+    "version": 3,
+    "createdAt": "2026-11-24T09:00:00Z",
+    "updatedAt": "2026-12-18T11:00:00Z"
+  },
+  {
+    "id": "LSN-079",
+    "title": "Paint shapes 8",
+    "courseId": "CRS-019",
+    "subjectId": "SUB-009",
+    "grade": "Grade 3B",
+    "track": "ICT",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "REJECTED",
+    "languages": [
+      "EN"
+    ],
+    "version": 1,
+    "createdAt": "2026-11-25T09:00:00Z",
+    "updatedAt": "2026-12-19T11:00:00Z"
+  },
+  {
+    "id": "LSN-080",
+    "title": "If statements 8",
+    "courseId": "CRS-020",
+    "subjectId": "SUB-010",
+    "grade": "Grade 4B",
+    "track": "Lab",
+    "authorId": "USR-CA005",
+    "reviewerId": "USR-006",
+    "status": "APPROVED",
+    "languages": [
+      "EN"
+    ],
+    "version": 2,
+    "createdAt": "2026-11-26T09:00:00Z",
+    "updatedAt": "2026-12-20T11:00:00Z"
+  },
+  {
+    "id": "LSN-081",
+    "title": "Forever loop 9",
+    "courseId": "CRS-001",
+    "subjectId": "SUB-001",
+    "grade": "Grade 1A",
+    "track": "ICT",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "PUBLISHED",
+    "languages": [
+      "EN",
+      "SW",
+      "GU",
+      "AR"
+    ],
+    "version": 3,
+    "createdAt": "2026-11-27T09:00:00Z",
+    "updatedAt": "2026-12-01T11:00:00Z"
+  },
+  {
+    "id": "LSN-082",
+    "title": "Excel SUM 9",
+    "courseId": "CRS-002",
+    "subjectId": "SUB-002",
+    "grade": "Grade 2A",
+    "track": "ICT",
+    "authorId": "USR-CA002",
+    "reviewerId": "USR-006",
+    "status": "PENDING_REVIEW",
+    "languages": [
+      "EN"
+    ],
+    "version": 1,
+    "createdAt": "2026-11-01T09:00:00Z",
+    "updatedAt": "2026-12-02T11:00:00Z"
+  },
+  {
+    "id": "LSN-083",
+    "title": "Heat transfer 9",
+    "courseId": "CRS-003",
+    "subjectId": "SUB-003",
+    "grade": "Grade 3B",
+    "track": "Coding",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "DRAFT",
+    "languages": [
+      "EN"
+    ],
+    "version": 2,
+    "createdAt": "2026-11-02T09:00:00Z",
+    "updatedAt": "2026-12-03T11:00:00Z"
+  },
+  {
+    "id": "LSN-084",
+    "title": "Sensors around us 9",
+    "courseId": "CRS-004",
+    "subjectId": "SUB-004",
+    "grade": "Grade 4B",
+    "track": "Science",
+    "authorId": "USR-CA004",
+    "reviewerId": "USR-006",
+    "status": "REJECTED",
+    "languages": [
+      "EN"
+    ],
+    "version": 3,
+    "createdAt": "2026-11-03T09:00:00Z",
+    "updatedAt": "2026-12-04T11:00:00Z"
+  },
+  {
+    "id": "LSN-085",
+    "title": "LAN vs WAN 9",
+    "courseId": "CRS-005",
+    "subjectId": "SUB-005",
+    "grade": "Grade 5A",
+    "track": "Maths",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "APPROVED",
+    "languages": [
+      "EN"
+    ],
+    "version": 1,
+    "createdAt": "2026-11-04T09:00:00Z",
+    "updatedAt": "2026-12-05T11:00:00Z"
+  },
+  {
+    "id": "LSN-086",
+    "title": "Fractions quiz 9",
+    "courseId": "CRS-006",
+    "subjectId": "SUB-006",
+    "grade": "Grade 6A",
+    "track": "Language",
+    "authorId": "USR-CA001",
+    "reviewerId": "USR-006",
+    "status": "PUBLISHED",
+    "languages": [
+      "EN",
+      "SW",
+      "GU",
+      "AR"
+    ],
+    "version": 2,
+    "createdAt": "2026-11-05T09:00:00Z",
+    "updatedAt": "2026-12-06T11:00:00Z"
+  },
+  {
+    "id": "LSN-087",
+    "title": "States of matter 9",
+    "courseId": "CRS-007",
+    "subjectId": "SUB-007",
+    "grade": "Form I",
+    "track": "Language",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "PENDING_REVIEW",
+    "languages": [
+      "EN"
+    ],
+    "version": 3,
+    "createdAt": "2026-11-06T09:00:00Z",
+    "updatedAt": "2026-12-07T11:00:00Z"
+  },
+  {
+    "id": "LSN-088",
+    "title": "Typing in WordPad 9",
+    "courseId": "CRS-008",
+    "subjectId": "SUB-008",
+    "grade": "Form II",
+    "track": "AI",
+    "authorId": "USR-CA003",
+    "reviewerId": "USR-006",
+    "status": "DRAFT",
+    "languages": [
+      "EN"
+    ],
+    "version": 1,
+    "createdAt": "2026-11-07T09:00:00Z",
+    "updatedAt": "2026-12-08T11:00:00Z"
+  },
+  {
+    "id": "LSN-089",
+    "title": "Paint shapes 9",
+    "courseId": "CRS-009",
+    "subjectId": "SUB-009",
+    "grade": "Grade 1A",
+    "track": "ICT",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "REJECTED",
+    "languages": [
+      "EN"
+    ],
+    "version": 2,
+    "createdAt": "2026-11-08T09:00:00Z",
+    "updatedAt": "2026-12-09T11:00:00Z"
+  },
+  {
+    "id": "LSN-090",
+    "title": "If statements 9",
+    "courseId": "CRS-010",
+    "subjectId": "SUB-010",
+    "grade": "Grade 2A",
+    "track": "Lab",
+    "authorId": "USR-CA005",
+    "reviewerId": "USR-006",
+    "status": "APPROVED",
+    "languages": [
+      "EN"
+    ],
+    "version": 3,
+    "createdAt": "2026-11-09T09:00:00Z",
+    "updatedAt": "2026-12-10T11:00:00Z"
+  },
+  {
+    "id": "LSN-091",
+    "title": "Forever loop 10",
+    "courseId": "CRS-011",
+    "subjectId": "SUB-001",
+    "grade": "Grade 3B",
+    "track": "ICT",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "PUBLISHED",
+    "languages": [
+      "EN",
+      "SW",
+      "GU",
+      "AR"
+    ],
+    "version": 1,
+    "createdAt": "2026-11-10T09:00:00Z",
+    "updatedAt": "2026-12-11T11:00:00Z"
+  },
+  {
+    "id": "LSN-092",
+    "title": "Excel SUM 10",
+    "courseId": "CRS-012",
+    "subjectId": "SUB-002",
+    "grade": "Grade 4B",
+    "track": "ICT",
+    "authorId": "USR-CA002",
+    "reviewerId": "USR-006",
+    "status": "PENDING_REVIEW",
+    "languages": [
+      "EN"
+    ],
+    "version": 2,
+    "createdAt": "2026-11-11T09:00:00Z",
+    "updatedAt": "2026-12-12T11:00:00Z"
+  },
+  {
+    "id": "LSN-093",
+    "title": "Heat transfer 10",
+    "courseId": "CRS-013",
+    "subjectId": "SUB-003",
+    "grade": "Grade 5A",
+    "track": "Coding",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "DRAFT",
+    "languages": [
+      "EN"
+    ],
+    "version": 3,
+    "createdAt": "2026-11-12T09:00:00Z",
+    "updatedAt": "2026-12-13T11:00:00Z"
+  },
+  {
+    "id": "LSN-094",
+    "title": "Sensors around us 10",
+    "courseId": "CRS-014",
+    "subjectId": "SUB-004",
+    "grade": "Grade 6A",
+    "track": "Science",
+    "authorId": "USR-CA004",
+    "reviewerId": "USR-006",
+    "status": "REJECTED",
+    "languages": [
+      "EN"
+    ],
+    "version": 1,
+    "createdAt": "2026-11-13T09:00:00Z",
+    "updatedAt": "2026-12-14T11:00:00Z"
+  },
+  {
+    "id": "LSN-095",
+    "title": "LAN vs WAN 10",
+    "courseId": "CRS-015",
+    "subjectId": "SUB-005",
+    "grade": "Form I",
+    "track": "Maths",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "APPROVED",
+    "languages": [
+      "EN"
+    ],
+    "version": 2,
+    "createdAt": "2026-11-14T09:00:00Z",
+    "updatedAt": "2026-12-15T11:00:00Z"
+  },
+  {
+    "id": "LSN-096",
+    "title": "Fractions quiz 10",
+    "courseId": "CRS-016",
+    "subjectId": "SUB-006",
+    "grade": "Form II",
+    "track": "Language",
+    "authorId": "USR-CA001",
+    "reviewerId": "USR-006",
+    "status": "PUBLISHED",
+    "languages": [
+      "EN",
+      "SW",
+      "GU",
+      "AR"
+    ],
+    "version": 3,
+    "createdAt": "2026-11-15T09:00:00Z",
+    "updatedAt": "2026-12-16T11:00:00Z"
+  },
+  {
+    "id": "LSN-097",
+    "title": "States of matter 10",
+    "courseId": "CRS-017",
+    "subjectId": "SUB-007",
+    "grade": "Grade 1A",
+    "track": "Language",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "PENDING_REVIEW",
+    "languages": [
+      "EN"
+    ],
+    "version": 1,
+    "createdAt": "2026-11-16T09:00:00Z",
+    "updatedAt": "2026-12-17T11:00:00Z"
+  },
+  {
+    "id": "LSN-098",
+    "title": "Typing in WordPad 10",
+    "courseId": "CRS-018",
+    "subjectId": "SUB-008",
+    "grade": "Grade 2A",
+    "track": "AI",
+    "authorId": "USR-CA003",
+    "reviewerId": "USR-006",
+    "status": "DRAFT",
+    "languages": [
+      "EN"
+    ],
+    "version": 2,
+    "createdAt": "2026-11-17T09:00:00Z",
+    "updatedAt": "2026-12-18T11:00:00Z"
+  },
+  {
+    "id": "LSN-099",
+    "title": "Paint shapes 10",
+    "courseId": "CRS-019",
+    "subjectId": "SUB-009",
+    "grade": "Grade 3B",
+    "track": "ICT",
+    "authorId": "USR-005",
+    "reviewerId": "USR-006",
+    "status": "REJECTED",
+    "languages": [
+      "EN"
+    ],
+    "version": 3,
+    "createdAt": "2026-11-18T09:00:00Z",
+    "updatedAt": "2026-12-19T11:00:00Z"
+  },
+  {
+    "id": "LSN-100",
+    "title": "If statements 10",
+    "courseId": "CRS-020",
+    "subjectId": "SUB-010",
+    "grade": "Grade 4B",
+    "track": "Lab",
+    "authorId": "USR-CA005",
+    "reviewerId": "USR-006",
+    "status": "APPROVED",
+    "languages": [
+      "EN"
+    ],
+    "version": 1,
+    "createdAt": "2026-11-19T09:00:00Z",
+    "updatedAt": "2026-12-20T11:00:00Z"
+  }
+]

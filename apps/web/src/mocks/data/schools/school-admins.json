@@ -1,0 +1,102 @@
+[
+  {
+    "id": "USR-A001",
+    "name": "Amina Mollel",
+    "email": "school.admin@example.com",
+    "role": "SCHOOL_ADMIN",
+    "schoolId": "SCH-001",
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-A002",
+    "name": "Fatma Mushi",
+    "email": "school.admin2@example.com",
+    "role": "SCHOOL_ADMIN",
+    "schoolId": "SCH-002",
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-A003",
+    "name": "Peter Augustino",
+    "email": "school.admin3@example.com",
+    "role": "SCHOOL_ADMIN",
+    "schoolId": "SCH-003",
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-A004",
+    "name": "Neema Hamisi",
+    "email": "school.admin4@example.com",
+    "role": "SCHOOL_ADMIN",
+    "schoolId": "SCH-004",
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-A005",
+    "name": "Baraka Mrema",
+    "email": "school.admin5@example.com",
+    "role": "SCHOOL_ADMIN",
+    "schoolId": "SCH-005",
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-A006",
+    "name": "Zawadi Said",
+    "email": "school.admin6@example.com",
+    "role": "SCHOOL_ADMIN",
+    "schoolId": "SCH-006",
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-A007",
+    "name": "Juma Kweka",
+    "email": "school.admin7@example.com",
+    "role": "SCHOOL_ADMIN",
+    "schoolId": "SCH-007",
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-A008",
+    "name": "Imani Rashid",
+    "email": "school.admin8@example.com",
+    "role": "SCHOOL_ADMIN",
+    "schoolId": "SCH-008",
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-A009",
+    "name": "Halima Lyimo",
+    "email": "school.admin9@example.com",
+    "role": "SCHOOL_ADMIN",
+    "schoolId": "SCH-009",
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-A010",
+    "name": "Salma Mwanga",
+    "email": "school.admin10@example.com",
+    "role": "SCHOOL_ADMIN",
+    "schoolId": "SCH-010",
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  }
+]

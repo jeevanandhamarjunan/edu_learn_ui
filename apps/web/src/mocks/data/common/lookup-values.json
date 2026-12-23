@@ -1,0 +1,26 @@
+{
+  "editions": [
+    "Starter",
+    "Professional",
+    "Enterprise"
+  ],
+  "languages": [
+    "English",
+    "Kiswahili",
+    "Gujarati",
+    "Arabic"
+  ],
+  "attendance": [
+    "PRESENT",
+    "LATE",
+    "ABSENT",
+    "EXCUSED"
+  ],
+  "contentStatuses": [
+    "DRAFT",
+    "PENDING_REVIEW",
+    "REJECTED",
+    "APPROVED",
+    "PUBLISHED"
+  ]
+}

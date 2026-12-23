@@ -1,0 +1,23 @@
+[
+  {
+    "id": "SRV-001",
+    "title": "Lesson feedback Term 1",
+    "responses": 186,
+    "rating": 4.2,
+    "status": "OPEN"
+  },
+  {
+    "id": "SRV-002",
+    "title": "Lab experience survey",
+    "responses": 94,
+    "rating": 3.8,
+    "status": "OPEN"
+  },
+  {
+    "id": "SRV-003",
+    "title": "Teacher training pulse",
+    "responses": 42,
+    "rating": 4.5,
+    "status": "CLOSED"
+  }
+]

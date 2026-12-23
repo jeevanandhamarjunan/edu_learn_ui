@@ -1,11 +1,18 @@
+import { Provider } from 'react-redux'
 import { RouterProvider } from 'react-router'
-import { AppProviders } from '@/providers/AppProviders'
-import { router } from '@/routes'
+import { store } from '@/app/store'
+import { AuthBootstrap } from '@/features/auth/AuthBootstrap'
+import { ErrorBoundary } from '@/providers/ErrorBoundary'
+import { router } from '@/routes/AppRouter'
 
 export default function App() {
   return (
-    <AppProviders>
-      <RouterProvider router={router} />
-    </AppProviders>
+    <ErrorBoundary>
+      <Provider store={store}>
+        <AuthBootstrap>
+          <RouterProvider router={router} />
+        </AuthBootstrap>
+      </Provider>
+    </ErrorBoundary>
   )
 }

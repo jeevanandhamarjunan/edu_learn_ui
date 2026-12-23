@@ -1,0 +1,58 @@
+[
+  {
+    "id": "SPN-001",
+    "name": "Hope Foundation",
+    "schoolId": "SCH-001",
+    "amount": 500000,
+    "status": "PENDING"
+  },
+  {
+    "id": "SPN-002",
+    "name": "Umoja Foundation",
+    "schoolId": "SCH-002",
+    "amount": 575000,
+    "status": "ACTIVE"
+  },
+  {
+    "id": "SPN-003",
+    "name": "Kilimo Foundation",
+    "schoolId": "SCH-003",
+    "amount": 650000,
+    "status": "ACTIVE"
+  },
+  {
+    "id": "SPN-004",
+    "name": "Elimu Foundation",
+    "schoolId": "SCH-004",
+    "amount": 725000,
+    "status": "PENDING"
+  },
+  {
+    "id": "SPN-005",
+    "name": "Hope Foundation",
+    "schoolId": "SCH-005",
+    "amount": 800000,
+    "status": "ACTIVE"
+  },
+  {
+    "id": "SPN-006",
+    "name": "Umoja Foundation",
+    "schoolId": "SCH-006",
+    "amount": 875000,
+    "status": "ACTIVE"
+  },
+  {
+    "id": "SPN-007",
+    "name": "Kilimo Foundation",
+    "schoolId": "SCH-007",
+    "amount": 950000,
+    "status": "PENDING"
+  },
+  {
+    "id": "SPN-008",
+    "name": "Elimu Foundation",
+    "schoolId": "SCH-008",
+    "amount": 1025000,
+    "status": "ACTIVE"
+  }
+]

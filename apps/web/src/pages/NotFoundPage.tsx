@@ -1,23 +1,15 @@
-import { useNavigate } from 'react-router'
-import { useTranslation } from 'react-i18next'
-import { Button } from '@/components/common/Button'
-import { ROUTES } from '@/constants/routes'
-import { useDocumentTitle } from '@/hooks/useDocumentTitle'
+import { Link } from 'react-router'
+import { useAuth } from '@/hooks/useAuth'
 
 export function NotFoundPage() {
-  const { t } = useTranslation()
-  const navigate = useNavigate()
-  useDocumentTitle(t('errors.notFoundTitle'))
-
+  const { homePath, isAuthenticated } = useAuth()
   return (
-    <div className="page-stack">
-      <h1>{t('errors.notFoundTitle')}</h1>
-      <p className="muted">{t('errors.notFoundBody')}</p>
-      <div>
-        <Button onClick={() => navigate(ROUTES.home)}>
-          {t('errors.goHome')}
-        </Button>
-      </div>
+    <div className="content">
+      <h1>Page not found</h1>
+      <p className="muted">The page you requested does not exist.</p>
+      <Link className="btn pri" to={isAuthenticated ? homePath : '/auth/sign-in'}>
+        Continue
+      </Link>
     </div>
   )
 }

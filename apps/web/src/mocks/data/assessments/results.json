@@ -1,0 +1,562 @@
+[
+  {
+    "id": "RESU-001",
+    "studentId": "STU-001",
+    "assessmentId": "ASM-001",
+    "score": 40,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-002",
+    "studentId": "STU-002",
+    "assessmentId": "ASM-002",
+    "score": 41,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-003",
+    "studentId": "STU-003",
+    "assessmentId": "ASM-003",
+    "score": 42,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-004",
+    "studentId": "STU-004",
+    "assessmentId": "ASM-004",
+    "score": 43,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-005",
+    "studentId": "STU-005",
+    "assessmentId": "ASM-005",
+    "score": 44,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-006",
+    "studentId": "STU-006",
+    "assessmentId": "ASM-006",
+    "score": 45,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-007",
+    "studentId": "STU-007",
+    "assessmentId": "ASM-007",
+    "score": 46,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-008",
+    "studentId": "STU-008",
+    "assessmentId": "ASM-008",
+    "score": 47,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-009",
+    "studentId": "STU-009",
+    "assessmentId": "ASM-009",
+    "score": 48,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-010",
+    "studentId": "STU-010",
+    "assessmentId": "ASM-010",
+    "score": 49,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-011",
+    "studentId": "STU-011",
+    "assessmentId": "ASM-011",
+    "score": 50,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-012",
+    "studentId": "STU-012",
+    "assessmentId": "ASM-012",
+    "score": 51,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-013",
+    "studentId": "STU-013",
+    "assessmentId": "ASM-013",
+    "score": 52,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-014",
+    "studentId": "STU-014",
+    "assessmentId": "ASM-014",
+    "score": 53,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-015",
+    "studentId": "STU-015",
+    "assessmentId": "ASM-015",
+    "score": 54,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-016",
+    "studentId": "STU-016",
+    "assessmentId": "ASM-016",
+    "score": 55,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-017",
+    "studentId": "STU-017",
+    "assessmentId": "ASM-017",
+    "score": 56,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-018",
+    "studentId": "STU-018",
+    "assessmentId": "ASM-018",
+    "score": 57,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-019",
+    "studentId": "STU-019",
+    "assessmentId": "ASM-019",
+    "score": 58,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-020",
+    "studentId": "STU-020",
+    "assessmentId": "ASM-020",
+    "score": 59,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-021",
+    "studentId": "STU-021",
+    "assessmentId": "ASM-021",
+    "score": 60,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-022",
+    "studentId": "STU-022",
+    "assessmentId": "ASM-022",
+    "score": 61,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-023",
+    "studentId": "STU-023",
+    "assessmentId": "ASM-023",
+    "score": 62,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-024",
+    "studentId": "STU-024",
+    "assessmentId": "ASM-024",
+    "score": 63,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-025",
+    "studentId": "STU-025",
+    "assessmentId": "ASM-025",
+    "score": 64,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-026",
+    "studentId": "STU-026",
+    "assessmentId": "ASM-026",
+    "score": 65,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-027",
+    "studentId": "STU-027",
+    "assessmentId": "ASM-027",
+    "score": 66,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-028",
+    "studentId": "STU-028",
+    "assessmentId": "ASM-028",
+    "score": 67,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-029",
+    "studentId": "STU-029",
+    "assessmentId": "ASM-029",
+    "score": 68,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-030",
+    "studentId": "STU-030",
+    "assessmentId": "ASM-030",
+    "score": 69,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-031",
+    "studentId": "STU-031",
+    "assessmentId": "ASM-001",
+    "score": 70,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-032",
+    "studentId": "STU-032",
+    "assessmentId": "ASM-002",
+    "score": 71,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-033",
+    "studentId": "STU-033",
+    "assessmentId": "ASM-003",
+    "score": 72,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-034",
+    "studentId": "STU-034",
+    "assessmentId": "ASM-004",
+    "score": 73,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-035",
+    "studentId": "STU-035",
+    "assessmentId": "ASM-005",
+    "score": 74,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-036",
+    "studentId": "STU-036",
+    "assessmentId": "ASM-006",
+    "score": 75,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-037",
+    "studentId": "STU-037",
+    "assessmentId": "ASM-007",
+    "score": 76,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-038",
+    "studentId": "STU-038",
+    "assessmentId": "ASM-008",
+    "score": 77,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-039",
+    "studentId": "STU-039",
+    "assessmentId": "ASM-009",
+    "score": 78,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-040",
+    "studentId": "STU-040",
+    "assessmentId": "ASM-010",
+    "score": 79,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-041",
+    "studentId": "STU-041",
+    "assessmentId": "ASM-011",
+    "score": 80,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-042",
+    "studentId": "STU-042",
+    "assessmentId": "ASM-012",
+    "score": 81,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-043",
+    "studentId": "STU-043",
+    "assessmentId": "ASM-013",
+    "score": 82,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-044",
+    "studentId": "STU-044",
+    "assessmentId": "ASM-014",
+    "score": 83,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-045",
+    "studentId": "STU-045",
+    "assessmentId": "ASM-015",
+    "score": 84,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-046",
+    "studentId": "STU-046",
+    "assessmentId": "ASM-016",
+    "score": 85,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-047",
+    "studentId": "STU-047",
+    "assessmentId": "ASM-017",
+    "score": 86,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-048",
+    "studentId": "STU-048",
+    "assessmentId": "ASM-018",
+    "score": 87,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-049",
+    "studentId": "STU-049",
+    "assessmentId": "ASM-019",
+    "score": 88,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-050",
+    "studentId": "STU-050",
+    "assessmentId": "ASM-020",
+    "score": 89,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-051",
+    "studentId": "STU-051",
+    "assessmentId": "ASM-021",
+    "score": 40,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-052",
+    "studentId": "STU-052",
+    "assessmentId": "ASM-022",
+    "score": 41,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-053",
+    "studentId": "STU-053",
+    "assessmentId": "ASM-023",
+    "score": 42,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-054",
+    "studentId": "STU-054",
+    "assessmentId": "ASM-024",
+    "score": 43,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-055",
+    "studentId": "STU-055",
+    "assessmentId": "ASM-025",
+    "score": 44,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-056",
+    "studentId": "STU-056",
+    "assessmentId": "ASM-026",
+    "score": 45,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-057",
+    "studentId": "STU-057",
+    "assessmentId": "ASM-027",
+    "score": 46,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-058",
+    "studentId": "STU-058",
+    "assessmentId": "ASM-028",
+    "score": 47,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-059",
+    "studentId": "STU-059",
+    "assessmentId": "ASM-029",
+    "score": 48,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-060",
+    "studentId": "STU-060",
+    "assessmentId": "ASM-030",
+    "score": 49,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-061",
+    "studentId": "STU-061",
+    "assessmentId": "ASM-001",
+    "score": 50,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-062",
+    "studentId": "STU-062",
+    "assessmentId": "ASM-002",
+    "score": 51,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-063",
+    "studentId": "STU-063",
+    "assessmentId": "ASM-003",
+    "score": 52,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-064",
+    "studentId": "STU-064",
+    "assessmentId": "ASM-004",
+    "score": 53,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-065",
+    "studentId": "STU-065",
+    "assessmentId": "ASM-005",
+    "score": 54,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-066",
+    "studentId": "STU-066",
+    "assessmentId": "ASM-006",
+    "score": 55,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-067",
+    "studentId": "STU-067",
+    "assessmentId": "ASM-007",
+    "score": 56,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-068",
+    "studentId": "STU-068",
+    "assessmentId": "ASM-008",
+    "score": 57,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-069",
+    "studentId": "STU-069",
+    "assessmentId": "ASM-009",
+    "score": 58,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-070",
+    "studentId": "STU-070",
+    "assessmentId": "ASM-010",
+    "score": 59,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-071",
+    "studentId": "STU-071",
+    "assessmentId": "ASM-011",
+    "score": 60,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-072",
+    "studentId": "STU-072",
+    "assessmentId": "ASM-012",
+    "score": 61,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-073",
+    "studentId": "STU-073",
+    "assessmentId": "ASM-013",
+    "score": 62,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-074",
+    "studentId": "STU-074",
+    "assessmentId": "ASM-014",
+    "score": 63,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-075",
+    "studentId": "STU-075",
+    "assessmentId": "ASM-015",
+    "score": 64,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-076",
+    "studentId": "STU-076",
+    "assessmentId": "ASM-016",
+    "score": 65,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-077",
+    "studentId": "STU-077",
+    "assessmentId": "ASM-017",
+    "score": 66,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-078",
+    "studentId": "STU-078",
+    "assessmentId": "ASM-018",
+    "score": 67,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-079",
+    "studentId": "STU-079",
+    "assessmentId": "ASM-019",
+    "score": 68,
+    "status": "GRADED"
+  },
+  {
+    "id": "RESU-080",
+    "studentId": "STU-080",
+    "assessmentId": "ASM-020",
+    "score": 69,
+    "status": "GRADED"
+  }
+]

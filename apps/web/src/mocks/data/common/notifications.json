@@ -1,0 +1,402 @@
+[
+  {
+    "id": "NTF-001",
+    "userId": "USR-001",
+    "title": "New approval waiting",
+    "body": "Open the related screen to take action.",
+    "read": true,
+    "createdAt": "2026-12-01T10:00:00Z"
+  },
+  {
+    "id": "NTF-002",
+    "userId": "USR-001B",
+    "title": "Lesson submitted for review",
+    "body": "Open the related screen to take action.",
+    "read": false,
+    "createdAt": "2026-12-02T10:00:00Z"
+  },
+  {
+    "id": "NTF-003",
+    "userId": "USR-A001",
+    "title": "Lab sync delayed",
+    "body": "Open the related screen to take action.",
+    "read": false,
+    "createdAt": "2026-12-03T10:00:00Z"
+  },
+  {
+    "id": "NTF-004",
+    "userId": "USR-P001",
+    "title": "Attendance saved",
+    "body": "Open the related screen to take action.",
+    "read": true,
+    "createdAt": "2026-12-04T10:00:00Z"
+  },
+  {
+    "id": "NTF-005",
+    "userId": "USR-A002",
+    "title": "New approval waiting",
+    "body": "Open the related screen to take action.",
+    "read": false,
+    "createdAt": "2026-12-05T10:00:00Z"
+  },
+  {
+    "id": "NTF-006",
+    "userId": "USR-P002",
+    "title": "Lesson submitted for review",
+    "body": "Open the related screen to take action.",
+    "read": false,
+    "createdAt": "2026-12-06T10:00:00Z"
+  },
+  {
+    "id": "NTF-007",
+    "userId": "USR-A003",
+    "title": "Lab sync delayed",
+    "body": "Open the related screen to take action.",
+    "read": true,
+    "createdAt": "2026-12-07T10:00:00Z"
+  },
+  {
+    "id": "NTF-008",
+    "userId": "USR-P003",
+    "title": "Attendance saved",
+    "body": "Open the related screen to take action.",
+    "read": false,
+    "createdAt": "2026-12-08T10:00:00Z"
+  },
+  {
+    "id": "NTF-009",
+    "userId": "USR-A004",
+    "title": "New approval waiting",
+    "body": "Open the related screen to take action.",
+    "read": false,
+    "createdAt": "2026-12-09T10:00:00Z"
+  },
+  {
+    "id": "NTF-010",
+    "userId": "USR-P004",
+    "title": "Lesson submitted for review",
+    "body": "Open the related screen to take action.",
+    "read": true,
+    "createdAt": "2026-12-10T10:00:00Z"
+  },
+  {
+    "id": "NTF-011",
+    "userId": "USR-A005",
+    "title": "Lab sync delayed",
+    "body": "Open the related screen to take action.",
+    "read": false,
+    "createdAt": "2026-12-11T10:00:00Z"
+  },
+  {
+    "id": "NTF-012",
+    "userId": "USR-P005",
+    "title": "Attendance saved",
+    "body": "Open the related screen to take action.",
+    "read": false,
+    "createdAt": "2026-12-12T10:00:00Z"
+  },
+  {
+    "id": "NTF-013",
+    "userId": "USR-A006",
+    "title": "New approval waiting",
+    "body": "Open the related screen to take action.",
+    "read": true,
+    "createdAt": "2026-12-13T10:00:00Z"
+  },
+  {
+    "id": "NTF-014",
+    "userId": "USR-P006",
+    "title": "Lesson submitted for review",
+    "body": "Open the related screen to take action.",
+    "read": false,
+    "createdAt": "2026-12-14T10:00:00Z"
+  },
+  {
+    "id": "NTF-015",
+    "userId": "USR-A007",
+    "title": "Lab sync delayed",
+    "body": "Open the related screen to take action.",
+    "read": false,
+    "createdAt": "2026-12-15T10:00:00Z"
+  },
+  {
+    "id": "NTF-016",
+    "userId": "USR-P007",
+    "title": "Attendance saved",
+    "body": "Open the related screen to take action.",
+    "read": true,
+    "createdAt": "2026-12-16T10:00:00Z"
+  },
+  {
+    "id": "NTF-017",
+    "userId": "USR-A008",
+    "title": "New approval waiting",
+    "body": "Open the related screen to take action.",
+    "read": false,
+    "createdAt": "2026-12-17T10:00:00Z"
+  },
+  {
+    "id": "NTF-018",
+    "userId": "USR-P008",
+    "title": "Lesson submitted for review",
+    "body": "Open the related screen to take action.",
+    "read": false,
+    "createdAt": "2026-12-18T10:00:00Z"
+  },
+  {
+    "id": "NTF-019",
+    "userId": "USR-A009",
+    "title": "Lab sync delayed",
+    "body": "Open the related screen to take action.",
+    "read": true,
+    "createdAt": "2026-12-19T10:00:00Z"
+  },
+  {
+    "id": "NTF-020",
+    "userId": "USR-P009",
+    "title": "Attendance saved",
+    "body": "Open the related screen to take action.",
+    "read": false,
+    "createdAt": "2026-12-20T10:00:00Z"
+  },
+  {
+    "id": "NTF-021",
+    "userId": "USR-A010",
+    "title": "New approval waiting",
+    "body": "Open the related screen to take action.",
+    "read": false,
+    "createdAt": "2026-12-01T10:00:00Z"
+  },
+  {
+    "id": "NTF-022",
+    "userId": "USR-P010",
+    "title": "Lesson submitted for review",
+    "body": "Open the related screen to take action.",
+    "read": true,
+    "createdAt": "2026-12-02T10:00:00Z"
+  },
+  {
+    "id": "NTF-023",
+    "userId": "USR-004",
+    "title": "Lab sync delayed",
+    "body": "Open the related screen to take action.",
+    "read": false,
+    "createdAt": "2026-12-03T10:00:00Z"
+  },
+  {
+    "id": "NTF-024",
+    "userId": "USR-T002",
+    "title": "Attendance saved",
+    "body": "Open the related screen to take action.",
+    "read": false,
+    "createdAt": "2026-12-04T10:00:00Z"
+  },
+  {
+    "id": "NTF-025",
+    "userId": "USR-T003",
+    "title": "New approval waiting",
+    "body": "Open the related screen to take action.",
+    "read": true,
+    "createdAt": "2026-12-05T10:00:00Z"
+  },
+  {
+    "id": "NTF-026",
+    "userId": "USR-T004",
+    "title": "Lesson submitted for review",
+    "body": "Open the related screen to take action.",
+    "read": false,
+    "createdAt": "2026-12-06T10:00:00Z"
+  },
+  {
+    "id": "NTF-027",
+    "userId": "USR-T005",
+    "title": "Lab sync delayed",
+    "body": "Open the related screen to take action.",
+    "read": false,
+    "createdAt": "2026-12-07T10:00:00Z"
+  },
+  {
+    "id": "NTF-028",
+    "userId": "USR-T006",
+    "title": "Attendance saved",
+    "body": "Open the related screen to take action.",
+    "read": true,
+    "createdAt": "2026-12-08T10:00:00Z"
+  },
+  {
+    "id": "NTF-029",
+    "userId": "USR-T007",
+    "title": "New approval waiting",
+    "body": "Open the related screen to take action.",
+    "read": false,
+    "createdAt": "2026-12-09T10:00:00Z"
+  },
+  {
+    "id": "NTF-030",
+    "userId": "USR-T008",
+    "title": "Lesson submitted for review",
+    "body": "Open the related screen to take action.",
+    "read": false,
+    "createdAt": "2026-12-10T10:00:00Z"
+  },
+  {
+    "id": "NTF-031",
+    "userId": "USR-T009",
+    "title": "Lab sync delayed",
+    "body": "Open the related screen to take action.",
+    "read": true,
+    "createdAt": "2026-12-11T10:00:00Z"
+  },
+  {
+    "id": "NTF-032",
+    "userId": "USR-T010",
+    "title": "Attendance saved",
+    "body": "Open the related screen to take action.",
+    "read": false,
+    "createdAt": "2026-12-12T10:00:00Z"
+  },
+  {
+    "id": "NTF-033",
+    "userId": "USR-T011",
+    "title": "New approval waiting",
+    "body": "Open the related screen to take action.",
+    "read": false,
+    "createdAt": "2026-12-13T10:00:00Z"
+  },
+  {
+    "id": "NTF-034",
+    "userId": "USR-T012",
+    "title": "Lesson submitted for review",
+    "body": "Open the related screen to take action.",
+    "read": true,
+    "createdAt": "2026-12-14T10:00:00Z"
+  },
+  {
+    "id": "NTF-035",
+    "userId": "USR-T013",
+    "title": "Lab sync delayed",
+    "body": "Open the related screen to take action.",
+    "read": false,
+    "createdAt": "2026-12-15T10:00:00Z"
+  },
+  {
+    "id": "NTF-036",
+    "userId": "USR-T014",
+    "title": "Attendance saved",
+    "body": "Open the related screen to take action.",
+    "read": false,
+    "createdAt": "2026-12-16T10:00:00Z"
+  },
+  {
+    "id": "NTF-037",
+    "userId": "USR-T015",
+    "title": "New approval waiting",
+    "body": "Open the related screen to take action.",
+    "read": true,
+    "createdAt": "2026-12-17T10:00:00Z"
+  },
+  {
+    "id": "NTF-038",
+    "userId": "USR-T016",
+    "title": "Lesson submitted for review",
+    "body": "Open the related screen to take action.",
+    "read": false,
+    "createdAt": "2026-12-18T10:00:00Z"
+  },
+  {
+    "id": "NTF-039",
+    "userId": "USR-T017",
+    "title": "Lab sync delayed",
+    "body": "Open the related screen to take action.",
+    "read": false,
+    "createdAt": "2026-12-19T10:00:00Z"
+  },
+  {
+    "id": "NTF-040",
+    "userId": "USR-T018",
+    "title": "Attendance saved",
+    "body": "Open the related screen to take action.",
+    "read": true,
+    "createdAt": "2026-12-20T10:00:00Z"
+  },
+  {
+    "id": "NTF-041",
+    "userId": "USR-T019",
+    "title": "New approval waiting",
+    "body": "Open the related screen to take action.",
+    "read": false,
+    "createdAt": "2026-12-01T10:00:00Z"
+  },
+  {
+    "id": "NTF-042",
+    "userId": "USR-T020",
+    "title": "Lesson submitted for review",
+    "body": "Open the related screen to take action.",
+    "read": false,
+    "createdAt": "2026-12-02T10:00:00Z"
+  },
+  {
+    "id": "NTF-043",
+    "userId": "USR-T021",
+    "title": "Lab sync delayed",
+    "body": "Open the related screen to take action.",
+    "read": true,
+    "createdAt": "2026-12-03T10:00:00Z"
+  },
+  {
+    "id": "NTF-044",
+    "userId": "USR-T022",
+    "title": "Attendance saved",
+    "body": "Open the related screen to take action.",
+    "read": false,
+    "createdAt": "2026-12-04T10:00:00Z"
+  },
+  {
+    "id": "NTF-045",
+    "userId": "USR-T023",
+    "title": "New approval waiting",
+    "body": "Open the related screen to take action.",
+    "read": false,
+    "createdAt": "2026-12-05T10:00:00Z"
+  },
+  {
+    "id": "NTF-046",
+    "userId": "USR-T024",
+    "title": "Lesson submitted for review",
+    "body": "Open the related screen to take action.",
+    "read": true,
+    "createdAt": "2026-12-06T10:00:00Z"
+  },
+  {
+    "id": "NTF-047",
+    "userId": "USR-T025",
+    "title": "Lab sync delayed",
+    "body": "Open the related screen to take action.",
+    "read": false,
+    "createdAt": "2026-12-07T10:00:00Z"
+  },
+  {
+    "id": "NTF-048",
+    "userId": "USR-T026",
+    "title": "Attendance saved",
+    "body": "Open the related screen to take action.",
+    "read": false,
+    "createdAt": "2026-12-08T10:00:00Z"
+  },
+  {
+    "id": "NTF-049",
+    "userId": "USR-T027",
+    "title": "New approval waiting",
+    "body": "Open the related screen to take action.",
+    "read": true,
+    "createdAt": "2026-12-09T10:00:00Z"
+  },
+  {
+    "id": "NTF-050",
+    "userId": "USR-T028",
+    "title": "Lesson submitted for review",
+    "body": "Open the related screen to take action.",
+    "read": false,
+    "createdAt": "2026-12-10T10:00:00Z"
+  }
+]

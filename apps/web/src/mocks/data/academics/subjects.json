@@ -1,0 +1,52 @@
+[
+  {
+    "id": "SUB-001",
+    "name": "Basic Computer Skills",
+    "track": "ICT"
+  },
+  {
+    "id": "SUB-002",
+    "name": "Advanced Computer",
+    "track": "ICT"
+  },
+  {
+    "id": "SUB-003",
+    "name": "Coding",
+    "track": "Coding"
+  },
+  {
+    "id": "SUB-004",
+    "name": "Science",
+    "track": "Science"
+  },
+  {
+    "id": "SUB-005",
+    "name": "Mathematics",
+    "track": "Maths"
+  },
+  {
+    "id": "SUB-006",
+    "name": "English",
+    "track": "Language"
+  },
+  {
+    "id": "SUB-007",
+    "name": "Kiswahili",
+    "track": "Language"
+  },
+  {
+    "id": "SUB-008",
+    "name": "AI Literacy",
+    "track": "AI"
+  },
+  {
+    "id": "SUB-009",
+    "name": "Digital Citizenship",
+    "track": "ICT"
+  },
+  {
+    "id": "SUB-010",
+    "name": "Lab Practicals",
+    "track": "Lab"
+  }
+]

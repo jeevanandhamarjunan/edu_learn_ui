@@ -1,0 +1,8 @@
+{
+  "termStructure": "3 terms",
+  "periodLength": 40,
+  "defaultPassMark": 50,
+  "defaultLanguage": "en",
+  "aiSafety": true,
+  "branding": "EduLearn"
+}

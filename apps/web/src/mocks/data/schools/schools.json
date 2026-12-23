@@ -1,0 +1,302 @@
+[
+  {
+    "id": "SCH-001",
+    "name": "Demo Primary School",
+    "code": "SCH001",
+    "domain": "demo-primary-school.edulearn.org",
+    "type": "Government",
+    "city": "Dar es Salaam",
+    "country": "Tanzania",
+    "edition": "Enterprise",
+    "seats": 1500,
+    "languages": [
+      "EN",
+      "SW",
+      "GU",
+      "AR"
+    ],
+    "branding": "Blue / orange",
+    "modules": [
+      "LMS",
+      "TMS",
+      "AI module",
+      "Offline lab server"
+    ],
+    "defaultLanguage": "sw",
+    "principalId": "USR-P001",
+    "adminId": "USR-A001",
+    "learners": 20,
+    "labSync": "Today",
+    "status": "ACTIVE",
+    "createdAt": "2026-01-10T09:00:00Z"
+  },
+  {
+    "id": "SCH-002",
+    "name": "Demo Secondary School",
+    "code": "SCH002",
+    "domain": "demo-secondary-school.edulearn.org",
+    "type": "Government Aided",
+    "city": "Arusha",
+    "country": "Tanzania",
+    "edition": "Enterprise",
+    "seats": 1000,
+    "languages": [
+      "EN",
+      "SW"
+    ],
+    "branding": "Blue",
+    "modules": [
+      "LMS",
+      "TMS",
+      "AI module",
+      "Offline lab server"
+    ],
+    "defaultLanguage": "en",
+    "principalId": "USR-P002",
+    "adminId": "USR-A002",
+    "learners": 20,
+    "labSync": "Today",
+    "status": "ACTIVE",
+    "createdAt": "2026-02-10T09:00:00Z"
+  },
+  {
+    "id": "SCH-003",
+    "name": "Community Lab A",
+    "code": "SCH003",
+    "domain": "community-lab-a.edulearn.org",
+    "type": "Community",
+    "city": "Mwanza",
+    "country": "Tanzania",
+    "edition": "Starter",
+    "seats": 400,
+    "languages": [
+      "EN",
+      "SW",
+      "GU",
+      "AR"
+    ],
+    "branding": "Blue / orange",
+    "modules": [
+      "LMS",
+      "TMS",
+      "AI module",
+      "Offline lab server"
+    ],
+    "defaultLanguage": "sw",
+    "principalId": "USR-P003",
+    "adminId": "USR-A003",
+    "learners": 20,
+    "labSync": "2 days ago",
+    "status": "SYNC_LATE",
+    "createdAt": "2026-03-10T09:00:00Z"
+  },
+  {
+    "id": "SCH-004",
+    "name": "Partner School B",
+    "code": "SCH004",
+    "domain": "partner-school-b.edulearn.org",
+    "type": "Government",
+    "city": "Nairobi",
+    "country": "Kenya",
+    "edition": "Professional",
+    "seats": 600,
+    "languages": [
+      "EN",
+      "SW"
+    ],
+    "branding": "Blue",
+    "modules": [
+      "LMS",
+      "TMS",
+      "AI module",
+      "Offline lab server"
+    ],
+    "defaultLanguage": "en",
+    "principalId": "USR-P004",
+    "adminId": "USR-A004",
+    "learners": 20,
+    "labSync": "Today",
+    "status": "ACTIVE",
+    "createdAt": "2026-04-10T09:00:00Z"
+  },
+  {
+    "id": "SCH-005",
+    "name": "Hope Primary School",
+    "code": "SCH005",
+    "domain": "hope-primary-school.edulearn.org",
+    "type": "Government Aided",
+    "city": "Mombasa",
+    "country": "Kenya",
+    "edition": "Professional",
+    "seats": 800,
+    "languages": [
+      "EN",
+      "SW",
+      "GU",
+      "AR"
+    ],
+    "branding": "Blue / orange",
+    "modules": [
+      "LMS",
+      "TMS",
+      "AI module",
+      "Offline lab server"
+    ],
+    "defaultLanguage": "sw",
+    "principalId": "USR-P005",
+    "adminId": "USR-A005",
+    "learners": 20,
+    "labSync": "Today",
+    "status": "ACTIVE",
+    "createdAt": "2026-05-10T09:00:00Z"
+  },
+  {
+    "id": "SCH-006",
+    "name": "Kilimanjaro Academy",
+    "code": "SCH006",
+    "domain": "kilimanjaro-academy.edulearn.org",
+    "type": "Community",
+    "city": "Kampala",
+    "country": "Uganda",
+    "edition": "Enterprise",
+    "seats": 1200,
+    "languages": [
+      "EN",
+      "SW"
+    ],
+    "branding": "Blue",
+    "modules": [
+      "LMS",
+      "TMS",
+      "AI module",
+      "Offline lab server"
+    ],
+    "defaultLanguage": "en",
+    "principalId": "USR-P006",
+    "adminId": "USR-A006",
+    "learners": 20,
+    "labSync": "Today",
+    "status": "ACTIVE",
+    "createdAt": "2026-06-10T09:00:00Z"
+  },
+  {
+    "id": "SCH-007",
+    "name": "Lakeview Secondary",
+    "code": "SCH007",
+    "domain": "lakeview-secondary.edulearn.org",
+    "type": "Government",
+    "city": "Dodoma",
+    "country": "Tanzania",
+    "edition": "Starter",
+    "seats": 500,
+    "languages": [
+      "EN",
+      "SW",
+      "GU",
+      "AR"
+    ],
+    "branding": "Blue / orange",
+    "modules": [
+      "LMS",
+      "TMS",
+      "AI module",
+      "Offline lab server"
+    ],
+    "defaultLanguage": "sw",
+    "principalId": "USR-P007",
+    "adminId": "USR-A007",
+    "learners": 20,
+    "labSync": "Today",
+    "status": "ACTIVE",
+    "createdAt": "2026-07-10T09:00:00Z"
+  },
+  {
+    "id": "SCH-008",
+    "name": "Uhuru Community School",
+    "code": "SCH008",
+    "domain": "uhuru-community-school.edulearn.org",
+    "type": "Government Aided",
+    "city": "Moshi",
+    "country": "Tanzania",
+    "edition": "Professional",
+    "seats": 700,
+    "languages": [
+      "EN",
+      "SW"
+    ],
+    "branding": "Blue",
+    "modules": [
+      "LMS",
+      "TMS",
+      "AI module",
+      "Offline lab server"
+    ],
+    "defaultLanguage": "en",
+    "principalId": "USR-P008",
+    "adminId": "USR-A008",
+    "learners": 20,
+    "labSync": "Today",
+    "status": "ACTIVE",
+    "createdAt": "2026-08-10T09:00:00Z"
+  },
+  {
+    "id": "SCH-009",
+    "name": "Mlimani Junior School",
+    "code": "SCH009",
+    "domain": "mlimani-junior-school.edulearn.org",
+    "type": "Community",
+    "city": "Tanga",
+    "country": "Tanzania",
+    "edition": "Starter",
+    "seats": 450,
+    "languages": [
+      "EN",
+      "SW",
+      "GU",
+      "AR"
+    ],
+    "branding": "Blue / orange",
+    "modules": [
+      "LMS",
+      "TMS",
+      "AI module",
+      "Offline lab server"
+    ],
+    "defaultLanguage": "sw",
+    "principalId": "USR-P009",
+    "adminId": "USR-A009",
+    "learners": 20,
+    "labSync": "Today",
+    "status": "ACTIVE",
+    "createdAt": "2026-01-10T09:00:00Z"
+  },
+  {
+    "id": "SCH-010",
+    "name": "Coastal STEM Lab",
+    "code": "SCH010",
+    "domain": "coastal-stem-lab.edulearn.org",
+    "type": "Government",
+    "city": "Mbeya",
+    "country": "Tanzania",
+    "edition": "Enterprise",
+    "seats": 900,
+    "languages": [
+      "EN",
+      "SW"
+    ],
+    "branding": "Blue",
+    "modules": [
+      "LMS",
+      "TMS",
+      "AI module",
+      "Offline lab server"
+    ],
+    "defaultLanguage": "en",
+    "principalId": "USR-P010",
+    "adminId": "USR-A010",
+    "learners": 20,
+    "labSync": "Today",
+    "status": "ACTIVE",
+    "createdAt": "2026-02-10T09:00:00Z"
+  }
+]

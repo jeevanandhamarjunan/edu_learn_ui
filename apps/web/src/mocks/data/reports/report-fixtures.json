@@ -1,0 +1,47 @@
+[
+  {
+    "id": "RPT-001",
+    "name": "Daily lab report",
+    "category": "Operations"
+  },
+  {
+    "id": "RPT-002",
+    "name": "Class progress",
+    "category": "Learning"
+  },
+  {
+    "id": "RPT-003",
+    "name": "Pupil report card",
+    "category": "Learning"
+  },
+  {
+    "id": "RPT-004",
+    "name": "School overview",
+    "category": "School"
+  },
+  {
+    "id": "RPT-005",
+    "name": "Term impact report",
+    "category": "Sponsors"
+  },
+  {
+    "id": "RPT-006",
+    "name": "Content status",
+    "category": "Content"
+  },
+  {
+    "id": "RPT-007",
+    "name": "Lab health",
+    "category": "Operations"
+  },
+  {
+    "id": "RPT-008",
+    "name": "Attendance",
+    "category": "School"
+  },
+  {
+    "id": "RPT-009",
+    "name": "AI usage & quality",
+    "category": "AI"
+  }
+]

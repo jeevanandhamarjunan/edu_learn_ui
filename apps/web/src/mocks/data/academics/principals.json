@@ -1,0 +1,102 @@
+[
+  {
+    "id": "USR-P001",
+    "name": "Halima Petro",
+    "email": "principal@example.com",
+    "role": "PRINCIPAL",
+    "schoolId": "SCH-001",
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-P002",
+    "name": "Baraka Nnko",
+    "email": "principal2@example.com",
+    "role": "PRINCIPAL",
+    "schoolId": "SCH-002",
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-P003",
+    "name": "Zawadi Ali",
+    "email": "principal3@example.com",
+    "role": "PRINCIPAL",
+    "schoolId": "SCH-003",
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-P004",
+    "name": "Juma Mushi",
+    "email": "principal4@example.com",
+    "role": "PRINCIPAL",
+    "schoolId": "SCH-004",
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-P005",
+    "name": "Imani Augustino",
+    "email": "principal5@example.com",
+    "role": "PRINCIPAL",
+    "schoolId": "SCH-005",
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-P006",
+    "name": "Halima Hamisi",
+    "email": "principal6@example.com",
+    "role": "PRINCIPAL",
+    "schoolId": "SCH-006",
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-P007",
+    "name": "Salma Mrema",
+    "email": "principal7@example.com",
+    "role": "PRINCIPAL",
+    "schoolId": "SCH-007",
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-P008",
+    "name": "Rehema Said",
+    "email": "principal8@example.com",
+    "role": "PRINCIPAL",
+    "schoolId": "SCH-008",
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-P009",
+    "name": "Hassan Kweka",
+    "email": "principal9@example.com",
+    "role": "PRINCIPAL",
+    "schoolId": "SCH-009",
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  },
+  {
+    "id": "USR-P010",
+    "name": "Mary Rashid",
+    "email": "principal10@example.com",
+    "role": "PRINCIPAL",
+    "schoolId": "SCH-010",
+    "status": "ACTIVE",
+    "login": "Email",
+    "twoFactor": true
+  }
+]

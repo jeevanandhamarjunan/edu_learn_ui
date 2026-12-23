@@ -1,0 +1,142 @@
+[
+  {
+    "id": "LACT-001",
+    "classId": "CLS-001",
+    "labId": "LAB-001",
+    "title": "Grade 1A practical",
+    "status": "SCHEDULED"
+  },
+  {
+    "id": "LACT-002",
+    "classId": "CLS-002",
+    "labId": "LAB-002",
+    "title": "Grade 2A practical",
+    "status": "COMPLETED"
+  },
+  {
+    "id": "LACT-003",
+    "classId": "CLS-003",
+    "labId": "LAB-003",
+    "title": "Grade 3B practical",
+    "status": "COMPLETED"
+  },
+  {
+    "id": "LACT-004",
+    "classId": "CLS-004",
+    "labId": "LAB-004",
+    "title": "Grade 4B practical",
+    "status": "SCHEDULED"
+  },
+  {
+    "id": "LACT-005",
+    "classId": "CLS-005",
+    "labId": "LAB-005",
+    "title": "Grade 5A practical",
+    "status": "COMPLETED"
+  },
+  {
+    "id": "LACT-006",
+    "classId": "CLS-006",
+    "labId": "LAB-006",
+    "title": "Grade 6A practical",
+    "status": "COMPLETED"
+  },
+  {
+    "id": "LACT-007",
+    "classId": "CLS-007",
+    "labId": "LAB-007",
+    "title": "Form I practical",
+    "status": "SCHEDULED"
+  },
+  {
+    "id": "LACT-008",
+    "classId": "CLS-008",
+    "labId": "LAB-008",
+    "title": "Form II practical",
+    "status": "COMPLETED"
+  },
+  {
+    "id": "LACT-009",
+    "classId": "CLS-009",
+    "labId": "LAB-009",
+    "title": "Grade 1A-2 practical",
+    "status": "COMPLETED"
+  },
+  {
+    "id": "LACT-010",
+    "classId": "CLS-010",
+    "labId": "LAB-010",
+    "title": "Grade 2A-2 practical",
+    "status": "SCHEDULED"
+  },
+  {
+    "id": "LACT-011",
+    "classId": "CLS-011",
+    "labId": "LAB-001",
+    "title": "Grade 3B-2 practical",
+    "status": "COMPLETED"
+  },
+  {
+    "id": "LACT-012",
+    "classId": "CLS-012",
+    "labId": "LAB-002",
+    "title": "Grade 4B-2 practical",
+    "status": "COMPLETED"
+  },
+  {
+    "id": "LACT-013",
+    "classId": "CLS-013",
+    "labId": "LAB-003",
+    "title": "Grade 5A-2 practical",
+    "status": "SCHEDULED"
+  },
+  {
+    "id": "LACT-014",
+    "classId": "CLS-014",
+    "labId": "LAB-004",
+    "title": "Grade 6A-2 practical",
+    "status": "COMPLETED"
+  },
+  {
+    "id": "LACT-015",
+    "classId": "CLS-015",
+    "labId": "LAB-005",
+    "title": "Form I-2 practical",
+    "status": "COMPLETED"
+  },
+  {
+    "id": "LACT-016",
+    "classId": "CLS-016",
+    "labId": "LAB-006",
+    "title": "Form II-2 practical",
+    "status": "SCHEDULED"
+  },
+  {
+    "id": "LACT-017",
+    "classId": "CLS-017",
+    "labId": "LAB-007",
+    "title": "Grade 1A-3 practical",
+    "status": "COMPLETED"
+  },
+  {
+    "id": "LACT-018",
+    "classId": "CLS-018",
+    "labId": "LAB-008",
+    "title": "Grade 2A-3 practical",
+    "status": "COMPLETED"
+  },
+  {
+    "id": "LACT-019",
+    "classId": "CLS-019",
+    "labId": "LAB-009",
+    "title": "Grade 3B-3 practical",
+    "status": "SCHEDULED"
+  },
+  {
+    "id": "LACT-020",
+    "classId": "CLS-020",
+    "labId": "LAB-010",
+    "title": "Grade 4B-3 practical",
+    "status": "COMPLETED"
+  }
+]

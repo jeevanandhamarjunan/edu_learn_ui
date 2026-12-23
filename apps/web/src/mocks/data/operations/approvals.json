@@ -1,0 +1,38 @@
+[
+  {
+    "id": "APR-001",
+    "request": "Timetable change",
+    "from": "Amina Mollel",
+    "details": "Move Grade 4 Maths to Friday 09:20",
+    "schoolId": "SCH-001",
+    "status": "PENDING",
+    "submitted": "Today"
+  },
+  {
+    "id": "APR-002",
+    "request": "Substitute teacher",
+    "from": "System",
+    "details": "F. Ali covers P. Mushi (Fri 08:40)",
+    "schoolId": "SCH-001",
+    "status": "PENDING",
+    "submitted": "Today"
+  },
+  {
+    "id": "APR-003",
+    "request": "Year-end promotion",
+    "from": "Amina Mollel",
+    "details": "Promote pupils to next grade",
+    "schoolId": "SCH-001",
+    "status": "PENDING",
+    "submitted": "Yesterday"
+  },
+  {
+    "id": "APR-004",
+    "request": "Lesson publish",
+    "from": "Salma Rashid",
+    "details": "12 AI lessons reviewed – Grade 6 Excel",
+    "schoolId": "SCH-001",
+    "status": "PENDING",
+    "submitted": "Yesterday"
+  }
+]

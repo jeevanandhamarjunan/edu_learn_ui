@@ -1,0 +1,92 @@
+[
+  {
+    "id": "LAB-001",
+    "schoolId": "SCH-001",
+    "name": "Demo Primary School Lab 1",
+    "devices": 24,
+    "offline": 0,
+    "lastSync": "Today",
+    "status": "ONLINE"
+  },
+  {
+    "id": "LAB-002",
+    "schoolId": "SCH-002",
+    "name": "Demo Secondary School Lab 1",
+    "devices": 25,
+    "offline": 0,
+    "lastSync": "Today",
+    "status": "ONLINE"
+  },
+  {
+    "id": "LAB-003",
+    "schoolId": "SCH-003",
+    "name": "Community Lab A Lab 1",
+    "devices": 26,
+    "offline": 1,
+    "lastSync": "2 days ago",
+    "status": "DEGRADED"
+  },
+  {
+    "id": "LAB-004",
+    "schoolId": "SCH-004",
+    "name": "Partner School B Lab 1",
+    "devices": 27,
+    "offline": 0,
+    "lastSync": "Today",
+    "status": "ONLINE"
+  },
+  {
+    "id": "LAB-005",
+    "schoolId": "SCH-005",
+    "name": "Hope Primary School Lab 1",
+    "devices": 28,
+    "offline": 0,
+    "lastSync": "Today",
+    "status": "ONLINE"
+  },
+  {
+    "id": "LAB-006",
+    "schoolId": "SCH-006",
+    "name": "Kilimanjaro Academy Lab 1",
+    "devices": 29,
+    "offline": 0,
+    "lastSync": "Today",
+    "status": "ONLINE"
+  },
+  {
+    "id": "LAB-007",
+    "schoolId": "SCH-007",
+    "name": "Lakeview Secondary Lab 1",
+    "devices": 30,
+    "offline": 0,
+    "lastSync": "Today",
+    "status": "ONLINE"
+  },
+  {
+    "id": "LAB-008",
+    "schoolId": "SCH-008",
+    "name": "Uhuru Community School Lab 1",
+    "devices": 31,
+    "offline": 0,
+    "lastSync": "Today",
+    "status": "ONLINE"
+  },
+  {
+    "id": "LAB-009",
+    "schoolId": "SCH-009",
+    "name": "Mlimani Junior School Lab 1",
+    "devices": 24,
+    "offline": 0,
+    "lastSync": "Today",
+    "status": "ONLINE"
+  },
+  {
+    "id": "LAB-010",
+    "schoolId": "SCH-010",
+    "name": "Coastal STEM Lab Lab 1",
+    "devices": 25,
+    "offline": 0,
+    "lastSync": "Today",
+    "status": "ONLINE"
+  }
+]
